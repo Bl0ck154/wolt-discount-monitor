@@ -47,14 +47,14 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**36 cities with stored snapshots**, including **10 updated within 24 hours** as of 2026-12-11 04:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**36 cities with stored snapshots**, including **10 updated within 24 hours** as of 2026-12-11 07:13 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-11 07:13 | 220 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-11 07:13 | 308 |
 | [Oral](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Foral) | 2026-12-11 04:29 | 24 |
 | [Poprad](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fpoprad) | 2026-12-11 04:29 | 5 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-11 04:28 | 219 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-11 04:28 | 307 |
 | [Batumi](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Fbatumi) | 2026-12-11 02:05 | 82 |
 | [Haugesund](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fhaugesund) | 2026-12-11 00:17 | 19 |
 | [Siilinjärvi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsiilinjarvi) | 2026-12-11 00:17 | 0 |
