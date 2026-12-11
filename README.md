@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**34 cities with stored snapshots**, including **8 updated within 24 hours** as of 2026-12-11 02:05 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**35 cities with stored snapshots**, including **9 updated within 24 hours** as of 2026-12-11 03:01 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Poprad](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fpoprad) | 2026-12-11 03:01 | 5 |
 | [Batumi](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Fbatumi) | 2026-12-11 02:05 | 82 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-11 02:04 | 219 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-11 02:04 | 306 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-11 00:15 | 322 |
 | [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-11 00:15 | 529 |
 | [Belgrade](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fbelgrade) | 2026-11-27 09:47 | 362 |
-| [Nuremberg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fnuremberg) | 2026-11-19 16:36 | 152 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
