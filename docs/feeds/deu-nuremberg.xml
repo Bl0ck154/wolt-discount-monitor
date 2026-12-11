@@ -5,6 +5,5 @@
 <description>Recently detected public Wolt deals. Check final terms and eligibility in Wolt.</description>
 <language>en</language>
 <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://bl0ck154.github.io/wolt-discount-monitor/feeds/deu-nuremberg.xml" rel="self" type="application/rss+xml"/>
-<item><title>Pizza Hut Fürth: Get 30% off</title><link>https://wolt.com/en/deu/furth/restaurant/pizza-hut-frth</link><guid isPermaLink='false'>deu/nuremberg:pizza-hut-frth|get 30% off:2026-11-19T16:36:18.628Z</guid><pubDate>Thu, 19 Nov 2026 16:36:18 GMT</pubDate><description>Get 30% off. Check final price and terms in Wolt.</description></item>
-<item><title>The Holy Crepe: Get 30% off</title><link>https://wolt.com/en/deu/nuremberg/restaurant/the-holy-crepe</link><guid isPermaLink='false'>deu/nuremberg:the-holy-crepe|get 30% off:2026-11-19T16:36:18.628Z</guid><pubDate>Thu, 19 Nov 2026 16:36:18 GMT</pubDate><description>Get 30% off. Check final price and terms in Wolt.</description></item>
+
 </channel></rss>
