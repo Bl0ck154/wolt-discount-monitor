@@ -16,7 +16,15 @@
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/methodology/</loc>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/alb/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/cze/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/fin/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
@@ -41,6 +49,10 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/pol/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/rou/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
@@ -88,6 +100,14 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/alb/tirana/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/rou/iasi/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/geo/batumi/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -101,6 +121,10 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/poprad/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/rajamaki/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
