@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**46 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-11 21:41 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**47 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-11 21:42 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vranov nad Topľou](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fvranov-nad-toplou) | 2026-12-11 21:42 | 1 |
 | [Skopje](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fskopje) | 2026-12-11 21:41 | 74 |
 | [Nova Gorica](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fnova-gorica) | 2026-12-11 21:41 | 0 |
 | [Kristianstad](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fkristianstad) | 2026-12-11 21:40 | 2 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Ludwigsburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fludwigsburg) | 2026-12-11 18:38 | 34 |
 | [Iasi](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fiasi) | 2026-12-11 18:36 | 91 |
 | [Tirana](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Ftirana) | 2026-12-11 18:36 | 130 |
-| [Rajamäki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Frajamaki) | 2026-12-11 18:36 | 1 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
