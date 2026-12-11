@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**47 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-11 21:42 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**50 cities with stored snapshots**, including **24 updated within 24 hours** as of 2026-12-11 22:54 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Svendborg](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fsvendborg) | 2026-12-11 22:54 | 1 |
+| [Sombor](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fsombor) | 2026-12-11 22:54 | 3 |
+| [Beit She'an Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fbeit-shean-area) | 2026-12-11 22:54 | 3 |
 | [Vranov nad Topľou](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fvranov-nad-toplou) | 2026-12-11 21:42 | 1 |
 | [Skopje](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fskopje) | 2026-12-11 21:41 | 74 |
 | [Nova Gorica](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fnova-gorica) | 2026-12-11 21:41 | 0 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Tbilisi](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Ftbilisi) | 2026-12-11 21:38 | 195 |
 | [Orkanger](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Forkanger) | 2026-12-11 21:38 | 7 |
 | [Velika Gorica](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fvelika-gorica) | 2026-12-11 21:38 | 0 |
-| [Ludwigsburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fludwigsburg) | 2026-12-11 18:38 | 34 |
-| [Iasi](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fiasi) | 2026-12-11 18:36 | 91 |
-| [Tirana](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Ftirana) | 2026-12-11 18:36 | 130 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
