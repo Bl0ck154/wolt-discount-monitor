@@ -47,14 +47,14 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**54 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-12 04:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**54 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-12 07:10 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-12 07:10 | 224 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-12 07:09 | 284 |
 | [Lappeenranta](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flappeenranta) | 2026-12-12 04:19 | 18 |
 | [Graz](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fgraz) | 2026-12-12 04:19 | 19 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-12 04:18 | 224 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-12 04:18 | 283 |
 | [Moss](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fmoss) | 2026-12-12 00:35 | 26 |
 | [Frydek-Mistek](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Ffrydek-mistek) | 2026-12-12 00:35 | 20 |
 | [Beit She'an Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fbeit-shean-area) | 2026-12-12 00:34 | 3 |
