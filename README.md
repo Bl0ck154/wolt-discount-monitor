@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**79 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-13 03:00 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**79 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-13 05:41 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-13 03:00 | 223 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-13 02:59 | 284 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-13 05:41 | 223 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-13 05:41 | 285 |
 | [Déli agglomeráció](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fdeli-agglomeracio) | 2026-12-13 01:09 | 2 |
 | [Strakonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fstrakonice) | 2026-12-13 01:09 | 4 |
 | [Skive](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fskive) | 2026-12-13 01:09 | 0 |
