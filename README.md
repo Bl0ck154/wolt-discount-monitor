@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**84 cities with stored snapshots**, including **35 updated within 24 hours** as of 2026-12-13 07:11 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**84 cities with stored snapshots**, including **35 updated within 24 hours** as of 2026-12-13 07:59 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Loznica](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Floznica) | 2026-12-13 07:11 | 2 |
-| [Reykjanesbær](https://bl0ck154.github.io/wolt-discount-monitor/?city=isl%2Freykjanesbaer) | 2026-12-13 07:11 | 0 |
-| [Dubrovnik](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fdubrovnik) | 2026-12-13 07:11 | 2 |
+| [Dubrovnik](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fdubrovnik) | 2026-12-13 07:59 | 2 |
+| [Loznica](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Floznica) | 2026-12-13 07:59 | 2 |
+| [Reykjanesbær](https://bl0ck154.github.io/wolt-discount-monitor/?city=isl%2Freykjanesbaer) | 2026-12-13 07:59 | 0 |
 | [Beit Shemesh Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fbeit-shemesh-area) | 2026-12-13 06:23 | 5 |
 | [Resita](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fresita) | 2026-12-13 05:42 | 3 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-13 05:41 | 223 |
