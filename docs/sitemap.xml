@@ -89,7 +89,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/svk/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/swe/</loc>
@@ -208,6 +208,14 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/bergisch-gladbach/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/de/cities/deu/bergisch-gladbach/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/nor/orkanger/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -218,6 +226,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/poprad/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/handlova/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/isr/beit-shean-area/</loc>
