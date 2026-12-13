@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**79 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-13 05:41 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**80 cities with stored snapshots**, including **31 updated within 24 hours** as of 2026-12-13 05:42 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Resita](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fresita) | 2026-12-13 05:42 | 3 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-13 05:41 | 223 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-13 05:41 | 285 |
 | [Déli agglomeráció](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fdeli-agglomeracio) | 2026-12-13 01:09 | 2 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Roskilde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Froskilde) | 2026-12-13 01:06 | 27 |
 | [Store Heddinge](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstore-heddinge) | 2026-12-13 01:06 | 0 |
 | [Marijampolė](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fmarijampole) | 2026-12-13 01:05 | 13 |
-| [Patras](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fpatra) | 2026-12-13 01:04 | 63 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
