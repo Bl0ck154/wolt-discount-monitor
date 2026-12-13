@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**81 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-13 06:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**83 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-13 06:33 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Dubrovnik](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fdubrovnik) | 2026-12-13 06:33 | 2 |
+| [Loznica](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Floznica) | 2026-12-13 06:33 | 2 |
 | [Beit Shemesh Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fbeit-shemesh-area) | 2026-12-13 06:23 | 5 |
 | [Resita](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fresita) | 2026-12-13 05:42 | 3 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-13 05:41 | 223 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Strakonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fstrakonice) | 2026-12-13 01:09 | 4 |
 | [Skive](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fskive) | 2026-12-13 01:09 | 0 |
 | [Eiker](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Feiker) | 2026-12-13 01:07 | 13 |
-| [Roskilde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Froskilde) | 2026-12-13 01:06 | 27 |
-| [Store Heddinge](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstore-heddinge) | 2026-12-13 01:06 | 0 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
