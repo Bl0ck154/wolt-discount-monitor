@@ -16,10 +16,6 @@
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/methodology/</loc>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/alb/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/aut/</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
@@ -73,7 +69,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/pol/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/rou/</loc>
@@ -92,32 +88,28 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/mkd/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/berlin/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/de/cities/deu/berlin/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/cze/prague/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cs/cities/cze/prague/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/pol/warsaw/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/pl/cities/pol/warsaw/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/ltu/vilnius/</loc>
@@ -136,22 +128,6 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/geo/tbilisi/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/alb/tirana/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/rou/iasi/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/mkd/skopje/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/grc/patra/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -162,14 +138,6 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/cyp/paphos/</loc>
     <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/ludwigsburg/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/de/cities/deu/ludwigsburg/</loc>
-    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/roskilde/</loc>
@@ -232,10 +200,6 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/nor/orkanger/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/rou/braila/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -296,10 +260,6 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/kristianstad/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/srb/loznica/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -308,16 +268,8 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/rajamaki/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/svendborg/</loc>
     <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/vranov-nad-toplou/</loc>
-    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/rou/zalau/</loc>
