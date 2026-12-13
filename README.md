@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**70 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-13 01:03 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**72 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-13 01:04 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Patras](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fpatra) | 2026-12-13 01:04 | 63 |
+| [Ringkøbing](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fringkoebing) | 2026-12-13 01:04 | 0 |
 | [Haderslev](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhaderslev) | 2026-12-13 01:03 | 0 |
 | [Gori](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Fgori) | 2026-12-13 01:02 | 6 |
 | [Braila](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fbraila) | 2026-12-13 01:01 | 6 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Göteborg](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fgoteborg) | 2026-12-13 00:59 | 58 |
 | [Cheb](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fcheb) | 2026-12-13 00:59 | 5 |
 | [Handlová](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fhandlova) | 2026-12-13 00:58 | 4 |
-| [Bergisch Gladbach](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbergisch-gladbach) | 2026-12-13 00:58 | 7 |
-| [Karlovac](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fkarlovac) | 2026-12-13 00:58 | 6 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
