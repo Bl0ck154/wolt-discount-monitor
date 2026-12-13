@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**75 cities with stored snapshots**, including **28 updated within 24 hours** as of 2026-12-13 01:06 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**76 cities with stored snapshots**, including **29 updated within 24 hours** as of 2026-12-13 01:07 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Eiker](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Feiker) | 2026-12-13 01:07 | 13 |
 | [Roskilde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Froskilde) | 2026-12-13 01:06 | 27 |
 | [Store Heddinge](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstore-heddinge) | 2026-12-13 01:06 | 0 |
 | [Marijampolė](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fmarijampole) | 2026-12-13 01:05 | 13 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Gori](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Fgori) | 2026-12-13 01:02 | 6 |
 | [Braila](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fbraila) | 2026-12-13 01:01 | 6 |
 | [Zalaegerszeg](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fzalaegerszeg) | 2026-12-13 01:01 | 4 |
-| [Ashkelon](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fashkelon) | 2026-12-13 01:00 | 8 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
