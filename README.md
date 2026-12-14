@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**96 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-14 00:14 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**96 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-14 00:52 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Store Heddinge](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstore-heddinge) | 2026-12-14 00:52 | 0 |
 | [Esztergom](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fesztergom) | 2026-12-14 00:14 | 0 |
 | [Kauhajoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkauhajoki) | 2026-12-14 00:14 | 0 |
 | [Aegina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Faegina) | 2026-12-14 00:14 | 2 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Villingen-Schwenningen](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fvillingen-schwenningen) | 2026-12-13 22:58 | 29 |
 | [Ploiesti](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fploiesti) | 2026-12-13 22:58 | 30 |
 | [Ruka](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fruka) | 2026-12-13 22:57 | 0 |
-| [Banská Štiavnica](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fbanska-stiavnica) | 2026-12-13 22:57 | 7 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
