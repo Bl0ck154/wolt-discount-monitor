@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**114 cities with stored snapshots**, including **39 updated within 24 hours** as of 2026-12-14 19:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**114 cities with stored snapshots**, including **39 updated within 24 hours** as of 2026-12-14 19:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Ohrid](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fohrid) | 2026-12-14 19:19 | 15 |
-| [Turkestan](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fturkestan) | 2026-12-14 19:19 | 15 |
-| [Salamina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fsalamina) | 2026-12-14 19:19 | 14 |
+| [Ohrid](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fohrid) | 2026-12-14 19:22 | 15 |
+| [Salamina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fsalamina) | 2026-12-14 19:21 | 14 |
+| [Turkestan](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fturkestan) | 2026-12-14 19:21 | 15 |
 | [Pardes Hanna - Hadera area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fpardes-hanna) | 2026-12-14 06:24 | 16 |
 | [Kuopio](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkuopio) | 2026-12-14 06:24 | 19 |
 | [Hillerød](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhilleroed) | 2026-12-14 06:23 | 5 |
