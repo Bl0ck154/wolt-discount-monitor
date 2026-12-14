@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**93 cities with stored snapshots**, including **44 updated within 24 hours** as of 2026-12-13 22:58 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**96 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-14 00:09 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Kauhajoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkauhajoki) | 2026-12-14 00:09 | 0 |
+| [Esztergom](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fesztergom) | 2026-12-14 00:09 | 0 |
+| [Aegina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Faegina) | 2026-12-14 00:09 | 2 |
 | [Piatra Neamt](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fpiatra-neamt) | 2026-12-13 22:58 | 10 |
 | [Villingen-Schwenningen](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fvillingen-schwenningen) | 2026-12-13 22:58 | 29 |
 | [Ploiesti](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fploiesti) | 2026-12-13 22:58 | 30 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Banská Štiavnica](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fbanska-stiavnica) | 2026-12-13 22:57 | 7 |
 | [Zagreb](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fzagreb) | 2026-12-13 22:57 | 1 |
 | [Tervola](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Ftervola) | 2026-12-13 22:56 | 0 |
-| [Innsbruck](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Finnsbruck) | 2026-12-13 22:56 | 9 |
-| [Ľubovňa](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Flubovna) | 2026-12-13 22:56 | 1 |
-| [Dubrovnik](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fdubrovnik) | 2026-12-13 22:55 | 2 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
