@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**118 cities with stored snapshots**, including **43 updated within 24 hours** as of 2026-12-14 21:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**118 cities with stored snapshots**, including **28 updated within 24 hours** as of 2026-12-14 23:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Kokshetau](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fkokshetau) | 2026-12-14 21:24 | 30 |
-| [Grenå](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fgrena) | 2026-12-14 21:24 | 0 |
-| [Tiberias Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Ftiberias-area) | 2026-12-14 21:24 | 7 |
+| [Kokshetau](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fkokshetau) | 2026-12-14 23:23 | 30 |
+| [Tiberias Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Ftiberias-area) | 2026-12-14 23:23 | 6 |
+| [Grenå](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fgrena) | 2026-12-14 23:23 | 0 |
 | [Bruck an der Mur](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fbruck-an-der-mur) | 2026-12-14 19:23 | 1 |
 | [Ohrid](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fohrid) | 2026-12-14 19:22 | 15 |
 | [Salamina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fsalamina) | 2026-12-14 19:21 | 14 |
