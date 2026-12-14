@@ -47,18 +47,18 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**98 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-14 02:08 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**98 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-14 02:31 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-14 02:31 | 219 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-14 02:31 | 240 |
 | [Store Heddinge](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstore-heddinge) | 2026-12-14 02:08 | 0 |
 | [Hobro](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhobro) | 2026-12-14 02:07 | 0 |
 | [Salo](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsalo) | 2026-12-14 02:07 | 11 |
 | [Esztergom](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fesztergom) | 2026-12-14 00:14 | 0 |
 | [Kauhajoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkauhajoki) | 2026-12-14 00:14 | 0 |
 | [Aegina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Faegina) | 2026-12-14 00:14 | 2 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-14 00:13 | 219 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-14 00:13 | 240 |
 | [Piatra Neamt](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fpiatra-neamt) | 2026-12-13 22:58 | 10 |
 | [Villingen-Schwenningen](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fvillingen-schwenningen) | 2026-12-13 22:58 | 29 |
 
