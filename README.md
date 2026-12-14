@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**115 cities with stored snapshots**, including **40 updated within 24 hours** as of 2026-12-14 19:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**116 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-14 19:50 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Grenå](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fgrena) | 2026-12-14 19:50 | 0 |
 | [Bruck an der Mur](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fbruck-an-der-mur) | 2026-12-14 19:23 | 1 |
 | [Ohrid](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fohrid) | 2026-12-14 19:22 | 15 |
 | [Salamina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fsalamina) | 2026-12-14 19:21 | 14 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Hillerød](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhilleroed) | 2026-12-14 06:23 | 5 |
 | [Sigtuna](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fsigtuna) | 2026-12-14 06:23 | 0 |
 | [Smederevo](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fsmederevo) | 2026-12-14 06:23 | 3 |
-| [Vejle](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fvejle) | 2026-12-14 06:22 | 3 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
