@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**106 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-14 06:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**109 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-14 06:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Hillerød](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhilleroed) | 2026-12-14 06:23 | 5 |
+| [Sigtuna](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fsigtuna) | 2026-12-14 06:23 | 0 |
+| [Smederevo](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fsmederevo) | 2026-12-14 06:23 | 3 |
 | [Vejle](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fvejle) | 2026-12-14 06:22 | 3 |
 | [Umeå](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fumea) | 2026-12-14 06:22 | 12 |
 | [Katerini](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkaterini) | 2026-12-14 06:22 | 14 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Karditsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkarditsa) | 2026-12-14 06:21 | 10 |
 | [Mevaseret Zion Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fmevaseret-zion-area) | 2026-12-14 06:21 | 6 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-14 06:20 | 219 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-14 06:20 | 243 |
-| [Tartu](https://bl0ck154.github.io/wolt-discount-monitor/?city=est%2Ftartu) | 2026-12-14 02:33 | 43 |
-| [Békéscsaba](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fbekescsaba) | 2026-12-14 02:33 | 1 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
