@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**109 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-14 06:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**111 cities with stored snapshots**, including **36 updated within 24 hours** as of 2026-12-14 06:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Pardes Hanna - Hadera area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fpardes-hanna) | 2026-12-14 06:24 | 16 |
+| [Kuopio](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkuopio) | 2026-12-14 06:24 | 19 |
 | [Hillerød](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhilleroed) | 2026-12-14 06:23 | 5 |
 | [Sigtuna](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fsigtuna) | 2026-12-14 06:23 | 0 |
 | [Smederevo](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fsmederevo) | 2026-12-14 06:23 | 3 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Katerini](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkaterini) | 2026-12-14 06:22 | 14 |
 | [Solrød-Køge](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fsolroed-koege) | 2026-12-14 06:21 | 3 |
 | [Karditsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkarditsa) | 2026-12-14 06:21 | 10 |
-| [Mevaseret Zion Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fmevaseret-zion-area) | 2026-12-14 06:21 | 6 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-14 06:20 | 219 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
