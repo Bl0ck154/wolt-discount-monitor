@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**148 cities with stored snapshots**, including **40 updated within 24 hours** as of 2026-12-15 22:17 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**148 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-15 22:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Augsburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Faugsburg) | 2026-12-15 22:19 | 56 |
 | [Lyngby-Gentofte](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Flyngby-gentofte) | 2026-12-15 22:17 | 24 |
 | [Patras](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fpatra) | 2026-12-15 22:17 | 60 |
 | [Wiltz](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fwiltz) | 2026-12-15 22:17 | 0 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Nováky](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fnovaky) | 2026-12-15 21:12 | 8 |
 | [Pitesti](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fpitesti) | 2026-12-15 21:10 | 27 |
 | [Hørsholm-Rungsted](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhoersholm-rungsted) | 2026-12-15 21:10 | 4 |
-| [Serres](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fserres) | 2026-12-15 21:10 | 15 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
