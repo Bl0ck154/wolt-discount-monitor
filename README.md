@@ -47,20 +47,20 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**118 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-15 02:39 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**118 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-15 03:42 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-15 03:42 | 270 |
+| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-15 03:41 | 337 |
+| [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-15 03:41 | 480 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-15 03:41 | 208 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-15 03:41 | 239 |
 | [Grenå](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fgrena) | 2026-12-15 02:39 | 0 |
 | [Tiberias Area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Ftiberias-area) | 2026-12-15 02:39 | 6 |
 | [Kokshetau](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fkokshetau) | 2026-12-15 02:39 | 30 |
 | [Bruck an der Mur](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fbruck-an-der-mur) | 2026-12-14 19:23 | 1 |
 | [Ohrid](https://bl0ck154.github.io/wolt-discount-monitor/?city=mkd%2Fohrid) | 2026-12-14 19:22 | 15 |
-| [Salamina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fsalamina) | 2026-12-14 19:21 | 14 |
-| [Turkestan](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fturkestan) | 2026-12-14 19:21 | 15 |
-| [Pardes Hanna - Hadera area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fpardes-hanna) | 2026-12-14 06:24 | 16 |
-| [Kuopio](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkuopio) | 2026-12-14 06:24 | 19 |
-| [Hillerød](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhilleroed) | 2026-12-14 06:23 | 5 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
