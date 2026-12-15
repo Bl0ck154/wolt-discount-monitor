@@ -47,15 +47,15 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**135 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-15 05:44 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**135 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-15 05:45 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Nagykanizsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnagykanizsa) | 2026-12-15 05:45 | 0 |
+| [Bremerhaven](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbremerhaven) | 2026-12-15 05:45 | 12 |
+| [Jesenice-Pruhonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjesenice-pruhonice) | 2026-12-15 05:45 | 7 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-15 05:44 | 208 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-15 05:44 | 241 |
-| [Nagykanizsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnagykanizsa) | 2026-12-15 05:09 | 0 |
-| [Bremerhaven](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbremerhaven) | 2026-12-15 05:09 | 12 |
-| [Jesenice-Pruhonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjesenice-pruhonice) | 2026-12-15 05:09 | 7 |
 | [Sibiu](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fsibiu) | 2026-12-15 03:52 | 39 |
 | [Hajdúszoboszló](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fhajduszoboszlo) | 2026-12-15 03:51 | 0 |
 | [Varkaus](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fvarkaus) | 2026-12-15 03:51 | 2 |
