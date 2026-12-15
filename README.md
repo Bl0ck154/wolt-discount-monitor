@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**148 cities with stored snapshots**, including **40 updated within 24 hours** as of 2026-12-15 22:15 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**148 cities with stored snapshots**, including **40 updated within 24 hours** as of 2026-12-15 22:17 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Lyngby-Gentofte](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Flyngby-gentofte) | 2026-12-15 22:15 | 24 |
-| [Wiltz](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fwiltz) | 2026-12-15 22:15 | 0 |
-| [Patras](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fpatra) | 2026-12-15 22:15 | 60 |
+| [Lyngby-Gentofte](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Flyngby-gentofte) | 2026-12-15 22:17 | 24 |
+| [Patras](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fpatra) | 2026-12-15 22:17 | 60 |
+| [Wiltz](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fwiltz) | 2026-12-15 22:17 | 0 |
 | [Karlsruhe](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fkarlsruhe) | 2026-12-15 21:14 | 48 |
 | [Luxembourg East](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fluxembourg-east) | 2026-12-15 21:12 | 1 |
 | [Uppsala](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fuppsala) | 2026-12-15 21:12 | 38 |
