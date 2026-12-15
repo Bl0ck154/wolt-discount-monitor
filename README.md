@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**145 cities with stored snapshots**, including **36 updated within 24 hours** as of 2026-12-15 21:12 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**146 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-15 21:14 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Karlsruhe](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fkarlsruhe) | 2026-12-15 21:14 | 48 |
 | [Luxembourg East](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fluxembourg-east) | 2026-12-15 21:12 | 1 |
 | [Uppsala](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fuppsala) | 2026-12-15 21:12 | 38 |
 | [Nováky](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fnovaky) | 2026-12-15 21:12 | 8 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Hornbæk](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhornbaek) | 2026-12-15 21:09 | 0 |
 | [Slovenj Gradec](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fslovenj-gradec) | 2026-12-15 21:09 | 0 |
 | [Imatra](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fimatra) | 2026-12-15 21:09 | 2 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-15 11:36 | 218 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
