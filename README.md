@@ -47,12 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**134 cities with stored snapshots**, including **40 updated within 24 hours** as of 2026-12-15 04:46 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**135 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-15 05:09 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Bremerhaven](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbremerhaven) | 2026-12-15 04:46 | 12 |
-| [Nagykanizsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnagykanizsa) | 2026-12-15 04:46 | 0 |
+| [Nagykanizsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnagykanizsa) | 2026-12-15 05:09 | 0 |
+| [Bremerhaven](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbremerhaven) | 2026-12-15 05:09 | 12 |
+| [Jesenice-Pruhonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjesenice-pruhonice) | 2026-12-15 05:09 | 7 |
 | [Sibiu](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fsibiu) | 2026-12-15 03:52 | 39 |
 | [Hajdúszoboszló](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fhajduszoboszlo) | 2026-12-15 03:51 | 0 |
 | [Varkaus](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fvarkaus) | 2026-12-15 03:51 | 2 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Ljubljana](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fljubljana) | 2026-12-15 03:49 | 6 |
 | [Kilkis](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkilkis) | 2026-12-15 03:49 | 3 |
 | [Velence](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fvelence) | 2026-12-15 03:47 | 2 |
-| [Hämeenkyrö](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fhameenkyro) | 2026-12-15 03:47 | 2 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
