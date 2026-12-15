@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**139 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-15 21:09 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**142 cities with stored snapshots**, including **33 updated within 24 hours** as of 2026-12-15 21:10 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Pitesti](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fpitesti) | 2026-12-15 21:10 | 27 |
+| [Hørsholm-Rungsted](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhoersholm-rungsted) | 2026-12-15 21:10 | 4 |
+| [Serres](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fserres) | 2026-12-15 21:10 | 15 |
 | [Hornbæk](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhornbaek) | 2026-12-15 21:09 | 0 |
 | [Slovenj Gradec](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fslovenj-gradec) | 2026-12-15 21:09 | 0 |
 | [Imatra](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fimatra) | 2026-12-15 21:09 | 2 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-15 11:35 | 254 |
 | [Drobeta-Turnu Severin](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fdrobeta-turnu-severin) | 2026-12-15 05:46 | 2 |
 | [Nagykanizsa](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnagykanizsa) | 2026-12-15 05:45 | 0 |
-| [Bremerhaven](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbremerhaven) | 2026-12-15 05:45 | 12 |
-| [Jesenice-Pruhonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjesenice-pruhonice) | 2026-12-15 05:45 | 7 |
-| [Sibiu](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fsibiu) | 2026-12-15 03:52 | 39 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
