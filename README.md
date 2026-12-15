@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**136 cities with stored snapshots**, including **31 updated within 24 hours** as of 2026-12-15 12:34 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**139 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-15 18:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Slovenj Gradec](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fslovenj-gradec) | 2026-12-15 18:23 | 0 |
+| [Hornbæk](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhornbaek) | 2026-12-15 18:23 | 0 |
+| [Imatra](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fimatra) | 2026-12-15 18:23 | 3 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-15 11:36 | 218 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-15 11:35 | 254 |
 | [Drobeta-Turnu Severin](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fdrobeta-turnu-severin) | 2026-12-15 05:46 | 2 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Bremerhaven](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbremerhaven) | 2026-12-15 05:45 | 12 |
 | [Jesenice-Pruhonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjesenice-pruhonice) | 2026-12-15 05:45 | 7 |
 | [Sibiu](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fsibiu) | 2026-12-15 03:52 | 39 |
-| [Hajdúszoboszló](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fhajduszoboszlo) | 2026-12-15 03:51 | 0 |
-| [Varkaus](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fvarkaus) | 2026-12-15 03:51 | 2 |
-| [Cluj-Napoca](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fcluj-napoca) | 2026-12-15 03:49 | 190 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
