@@ -47,11 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**149 cities with stored snapshots**, including **42 updated within 24 hours** as of 2026-12-15 22:52 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**149 cities with stored snapshots**, including **42 updated within 24 hours** as of 2026-12-15 22:54 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Białystok](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fbialystok) | 2026-12-15 22:52 | 20 |
+| [Białystok](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fbialystok) | 2026-12-15 22:54 | 20 |
 | [Augsburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Faugsburg) | 2026-12-15 22:19 | 56 |
 | [Lyngby-Gentofte](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Flyngby-gentofte) | 2026-12-15 22:17 | 24 |
 | [Patras](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fpatra) | 2026-12-15 22:17 | 60 |
