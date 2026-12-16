@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**152 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-16 00:42 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**152 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-16 02:57 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Hjørring](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhjoerring) | 2026-12-16 00:42 | 4 |
-| [Mažeikiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fmazeikiai) | 2026-12-16 00:42 | 4 |
-| [Suonenjoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsuonenjoki) | 2026-12-16 00:42 | 1 |
+| [Hjørring](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhjoerring) | 2026-12-16 02:57 | 4 |
+| [Mažeikiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fmazeikiai) | 2026-12-16 02:57 | 4 |
+| [Suonenjoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsuonenjoki) | 2026-12-16 02:57 | 1 |
 | [Białystok](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fbialystok) | 2026-12-15 22:54 | 20 |
 | [Augsburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Faugsburg) | 2026-12-15 22:19 | 56 |
 | [Lyngby-Gentofte](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Flyngby-gentofte) | 2026-12-15 22:17 | 24 |
