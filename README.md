@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**161 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-16 05:04 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**162 cities with stored snapshots**, including **38 updated within 24 hours** as of 2026-12-16 05:07 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Argos](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fargos) | 2026-12-16 05:07 | 3 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-16 05:04 | 207 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-16 05:04 | 237 |
 | [Roskilde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Froskilde) | 2026-12-16 04:00 | 35 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Salzburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fsalzburg) | 2026-12-16 03:02 | 10 |
 | [Ferizaj](https://bl0ck154.github.io/wolt-discount-monitor/?city=xkx%2Fferizaj) | 2026-12-16 03:02 | 8 |
 | [Rostock](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Frostock) | 2026-12-16 03:02 | 10 |
-| [Szólád](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fszolad) | 2026-12-16 03:01 | 1 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
