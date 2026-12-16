@@ -47,15 +47,15 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**162 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-16 18:00 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**162 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-16 19:10 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-16 19:10 | 222 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-16 19:10 | 246 |
 | [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-16 18:00 | 266 |
 | [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-16 18:00 | 341 |
 | [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-16 17:59 | 495 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-16 17:59 | 223 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-16 17:59 | 247 |
 | [Argos](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fargos) | 2026-12-16 05:07 | 3 |
 | [Roskilde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Froskilde) | 2026-12-16 04:00 | 35 |
 | [Rishon Lezion & Hashfela area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Frishon-lezion-hashfela-area) | 2026-12-16 03:59 | 70 |
