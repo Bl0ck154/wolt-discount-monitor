@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**158 cities with stored snapshots**, including **51 updated within 24 hours** as of 2026-12-16 03:02 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**159 cities with stored snapshots**, including **52 updated within 24 hours** as of 2026-12-16 03:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Gliwice](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fgliwice) | 2026-12-16 03:22 | 7 |
 | [Salzburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fsalzburg) | 2026-12-16 03:02 | 10 |
 | [Ferizaj](https://bl0ck154.github.io/wolt-discount-monitor/?city=xkx%2Fferizaj) | 2026-12-16 03:02 | 8 |
 | [Rostock](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Frostock) | 2026-12-16 03:02 | 10 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Suonenjoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsuonenjoki) | 2026-12-16 03:00 | 1 |
 | [Mažeikiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fmazeikiai) | 2026-12-16 03:00 | 4 |
 | [Hjørring](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhjoerring) | 2026-12-16 02:59 | 4 |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-16 02:59 | 274 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
