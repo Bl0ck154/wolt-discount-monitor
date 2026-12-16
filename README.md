@@ -47,11 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**175 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-16 22:59 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**175 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-16 23:01 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Mosonmagyaróvár](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fmosonmagyarovar) | 2026-12-16 22:35 | 0 |
+| [Mosonmagyaróvár](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fmosonmagyarovar) | 2026-12-16 23:01 | 0 |
 | [Lohja](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flohja) | 2026-12-16 22:22 | 5 |
 | [Shkodër](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Fshkoder) | 2026-12-16 22:20 | 5 |
 | [Peja](https://bl0ck154.github.io/wolt-discount-monitor/?city=xkx%2Fpeja) | 2026-12-16 22:20 | 1 |
