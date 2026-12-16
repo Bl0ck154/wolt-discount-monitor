@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**161 cities with stored snapshots**, including **36 updated within 24 hours** as of 2026-12-16 03:59 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**161 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-16 04:00 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Roskilde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Froskilde) | 2026-12-16 04:00 | 35 |
 | [Rishon Lezion & Hashfela area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Frishon-lezion-hashfela-area) | 2026-12-16 03:59 | 70 |
 | [Gliwice](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fgliwice) | 2026-12-16 03:59 | 7 |
 | [Fulnek](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Ffulnek) | 2026-12-16 03:59 | 9 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Szólád](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fszolad) | 2026-12-16 03:01 | 1 |
 | [Södertälje](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fsodertalje) | 2026-12-16 03:01 | 8 |
 | [Humenné](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fhumenne) | 2026-12-16 03:01 | 0 |
-| [Suonenjoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsuonenjoki) | 2026-12-16 03:00 | 1 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
