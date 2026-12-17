@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**186 cities with stored snapshots**, including **31 updated within 24 hours** as of 2026-12-17 18:11 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**186 cities with stored snapshots**, including **31 updated within 24 hours** as of 2026-12-17 18:13 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Jablonec nad Nisou](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjablonec-nad-nisou) | 2026-12-17 18:11 | 5 |
-| [Košice](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fkosice) | 2026-12-17 18:11 | 57 |
-| [Rethymno](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Frethymno) | 2026-12-17 18:11 | 7 |
+| [Košice](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fkosice) | 2026-12-17 18:13 | 57 |
+| [Rethymno](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Frethymno) | 2026-12-17 18:13 | 7 |
+| [Jablonec nad Nisou](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjablonec-nad-nisou) | 2026-12-17 18:13 | 5 |
 | [Slovenska Bistrica](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fslovenska-bistrica) | 2026-12-17 17:15 | 0 |
 | [Naantali](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fnaantali) | 2026-12-17 17:15 | 2 |
 | [Oslo Lufthavn](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Foslo-lufthavn) | 2026-12-17 17:15 | 6 |
