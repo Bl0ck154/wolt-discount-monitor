@@ -47,11 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**203 cities with stored snapshots**, including **35 updated within 24 hours** as of 2026-12-17 23:09 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**204 cities with stored snapshots**, including **36 updated within 24 hours** as of 2026-12-17 23:53 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Laihia](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flaihia) | 2026-12-17 23:09 | 3 |
+| [Haslev](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhaslev) | 2026-12-17 23:53 | 3 |
+| [Laihia](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flaihia) | 2026-12-17 23:53 | 3 |
 | [Veszprém](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fveszprem) | 2026-12-17 23:04 | 2 |
 | [Struer](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstruer) | 2026-12-17 23:03 | 5 |
 | [Remich](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fremich) | 2026-12-17 22:20 | 1 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Iisalmi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fiisalmi) | 2026-12-17 22:18 | 2 |
 | [Elverum](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Felverum) | 2026-12-17 20:53 | 1 |
 | [Parainen](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fparainen) | 2026-12-17 20:53 | 0 |
-| [Hvide Sande](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhvide-sande) | 2026-12-17 20:32 | 0 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
