@@ -47,17 +47,17 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**177 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-17 14:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**177 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-17 14:26 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-17 14:24 | 289 |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-17 14:26 | 289 |
+| [Marinići / Viškovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmarinici-viskovo) | 2026-12-17 14:26 | 0 |
+| [Trebišov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrebisov) | 2026-12-17 14:26 | 6 |
 | [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-17 14:24 | 343 |
 | [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-17 14:24 | 490 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-17 14:24 | 216 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-17 14:24 | 240 |
-| [Marinići / Viškovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmarinici-viskovo) | 2026-12-17 06:18 | 0 |
-| [Trebišov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrebisov) | 2026-12-17 06:18 | 6 |
 | [Mosonmagyaróvár](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fmosonmagyarovar) | 2026-12-16 23:01 | 0 |
 | [Lohja](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flohja) | 2026-12-16 22:22 | 5 |
 | [Shkodër](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Fshkoder) | 2026-12-16 22:20 | 5 |
