@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**191 cities with stored snapshots**, including **36 updated within 24 hours** as of 2026-12-17 19:11 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**192 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-17 19:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Dubnica nad Váhom](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdubnica-nad-vahom) | 2026-12-17 19:22 | 0 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-17 19:11 | 218 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-17 19:11 | 245 |
 | [Pleven](https://bl0ck154.github.io/wolt-discount-monitor/?city=bgr%2Fpleven) | 2026-12-17 19:04 | 31 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Tønsberg](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Ftonsberg) | 2026-12-17 18:14 | 1 |
 | [Košice](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fkosice) | 2026-12-17 18:13 | 57 |
 | [Rethymno](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Frethymno) | 2026-12-17 18:13 | 7 |
-| [Jablonec nad Nisou](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjablonec-nad-nisou) | 2026-12-17 18:13 | 5 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
