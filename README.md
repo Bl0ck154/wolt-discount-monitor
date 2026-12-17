@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**181 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-17 17:14 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**184 cities with stored snapshots**, including **28 updated within 24 hours** as of 2026-12-17 17:15 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Slovenska Bistrica](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fslovenska-bistrica) | 2026-12-17 17:15 | 0 |
+| [Naantali](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fnaantali) | 2026-12-17 17:15 | 2 |
+| [Oslo Lufthavn](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Foslo-lufthavn) | 2026-12-17 17:15 | 6 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-17 17:14 | 218 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-17 17:14 | 247 |
 | [Rožňava](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Froznava) | 2026-12-17 14:29 | 3 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Ashkelon](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fashkelon) | 2026-12-17 14:27 | 15 |
 | [Komotini](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkomotini) | 2026-12-17 14:27 | 10 |
 | [Nummela](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fnummela) | 2026-12-17 14:27 | 3 |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-17 14:26 | 289 |
-| [Marinići / Viškovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmarinici-viskovo) | 2026-12-17 14:26 | 0 |
-| [Trebišov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrebisov) | 2026-12-17 14:26 | 6 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
