@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**177 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-17 04:31 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**177 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-17 04:41 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-17 04:31 | 266 |
-| [Trebišov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrebisov) | 2026-12-17 04:31 | 6 |
-| [Marinići / Viškovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmarinici-viskovo) | 2026-12-17 04:31 | 0 |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-17 04:41 | 266 |
+| [Trebišov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrebisov) | 2026-12-17 04:41 | 6 |
+| [Marinići / Viškovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmarinici-viskovo) | 2026-12-17 04:41 | 0 |
 | [Mosonmagyaróvár](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fmosonmagyarovar) | 2026-12-16 23:01 | 0 |
 | [Lohja](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flohja) | 2026-12-16 22:22 | 5 |
 | [Shkodër](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Fshkoder) | 2026-12-16 22:20 | 5 |
