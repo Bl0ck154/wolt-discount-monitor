@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**199 cities with stored snapshots**, including **39 updated within 24 hours** as of 2026-12-17 22:18 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**200 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-17 22:20 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Remich](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fremich) | 2026-12-17 22:20 | 1 |
 | [Đakovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fdakovo) | 2026-12-17 22:18 | 0 |
 | [Indre Østfold](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Findre-oestfold) | 2026-12-17 22:18 | 4 |
 | [Iisalmi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fiisalmi) | 2026-12-17 22:18 | 2 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Mytilene](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fmytilene) | 2026-12-17 20:32 | 6 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-17 20:29 | 214 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-17 20:29 | 243 |
-| [Dubnica nad Váhom](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdubnica-nad-vahom) | 2026-12-17 19:24 | 0 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
