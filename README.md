@@ -47,11 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**192 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-17 19:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**192 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-17 19:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Dubnica nad Váhom](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdubnica-nad-vahom) | 2026-12-17 19:22 | 0 |
+| [Dubnica nad Váhom](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdubnica-nad-vahom) | 2026-12-17 19:24 | 0 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-17 19:11 | 218 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-17 19:11 | 245 |
 | [Pleven](https://bl0ck154.github.io/wolt-discount-monitor/?city=bgr%2Fpleven) | 2026-12-17 19:04 | 31 |
