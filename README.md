@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**202 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-17 23:02 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**202 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-17 23:04 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Veszprém](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fveszprem) | 2026-12-17 23:02 | 2 |
-| [Struer](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstruer) | 2026-12-17 23:02 | 5 |
+| [Veszprém](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fveszprem) | 2026-12-17 23:04 | 2 |
+| [Struer](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstruer) | 2026-12-17 23:03 | 5 |
 | [Remich](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fremich) | 2026-12-17 22:20 | 1 |
 | [Đakovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fdakovo) | 2026-12-17 22:18 | 0 |
 | [Indre Østfold](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Findre-oestfold) | 2026-12-17 22:18 | 4 |
