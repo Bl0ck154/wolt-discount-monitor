@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**205 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-18 03:35 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**205 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-18 03:37 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Laihia](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flaihia) | 2026-12-18 03:35 | 3 |
-| [Haslev](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhaslev) | 2026-12-18 03:35 | 3 |
-| [Brande](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fbrande) | 2026-12-18 03:35 | 0 |
+| [Brande](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fbrande) | 2026-12-18 03:37 | 0 |
+| [Haslev](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhaslev) | 2026-12-18 03:37 | 3 |
+| [Laihia](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flaihia) | 2026-12-18 03:37 | 3 |
 | [Veszprém](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fveszprem) | 2026-12-17 23:04 | 2 |
 | [Struer](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fstruer) | 2026-12-17 23:03 | 5 |
 | [Remich](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fremich) | 2026-12-17 22:20 | 1 |
