@@ -47,18 +47,18 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**213 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-18 13:56 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**213 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-18 13:57 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Sopot](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fsopot) | 2026-12-18 13:57 | 11 |
+| [Jämsä](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fjamsa) | 2026-12-18 13:57 | 3 |
+| [Muurame](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fmuurame) | 2026-12-18 13:57 | 3 |
 | [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-18 13:56 | 688 |
 | [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-18 13:56 | 342 |
 | [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-18 13:56 | 502 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-18 13:55 | 217 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-18 13:55 | 231 |
-| [Sopot](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fsopot) | 2026-12-18 05:25 | 23 |
-| [Jämsä](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fjamsa) | 2026-12-18 05:25 | 3 |
-| [Muurame](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fmuurame) | 2026-12-18 05:25 | 3 |
 | [Aglomeracja Śląska](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Faglomeracja-slaska) | 2026-12-18 03:40 | 26 |
 | [Paimio](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fpaimio) | 2026-12-18 03:40 | 7 |
 
