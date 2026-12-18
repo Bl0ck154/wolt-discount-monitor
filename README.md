@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**213 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-18 05:17 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**213 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-18 05:25 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Sopot](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fsopot) | 2026-12-18 05:17 | 23 |
-| [Muurame](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fmuurame) | 2026-12-18 05:17 | 3 |
-| [Jämsä](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fjamsa) | 2026-12-18 05:17 | 3 |
+| [Sopot](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fsopot) | 2026-12-18 05:25 | 23 |
+| [Jämsä](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fjamsa) | 2026-12-18 05:25 | 3 |
+| [Muurame](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fmuurame) | 2026-12-18 05:25 | 3 |
 | [Aglomeracja Śląska](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Faglomeracja-slaska) | 2026-12-18 03:40 | 26 |
 | [Paimio](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fpaimio) | 2026-12-18 03:40 | 7 |
 | [Zielona Góra](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fzielona-gora) | 2026-12-18 03:38 | 6 |
