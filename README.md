@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**248 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-19 15:56 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**249 cities with stored snapshots**, including **38 updated within 24 hours** as of 2026-12-19 17:27 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Ytre Enebakk](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fytre-enebakk) | 2026-12-19 17:27 | 0 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-19 15:56 | 213 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-19 15:56 | 240 |
 | [Vukovar](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fvukovar) | 2026-12-19 13:24 | 3 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Decin](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fdecin) | 2026-12-19 13:21 | 6 |
 | [Telavi](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Ftelavi) | 2026-12-19 13:21 | 2 |
 | [Hella](https://bl0ck154.github.io/wolt-discount-monitor/?city=isl%2Fhella) | 2026-12-19 13:21 | 0 |
-| [Podstrana](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fpodstrana) | 2026-12-19 13:19 | 0 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
