@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**234 cities with stored snapshots**, including **38 updated within 24 hours** as of 2026-12-19 01:58 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**235 cities with stored snapshots**, including **39 updated within 24 hours** as of 2026-12-19 02:00 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Narva](https://bl0ck154.github.io/wolt-discount-monitor/?city=est%2Fnarva) | 2026-12-19 02:00 | 7 |
 | [Mikkeli](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fmikkeli) | 2026-12-19 01:58 | 8 |
 | [Tornio](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Ftornio) | 2026-12-19 01:58 | 2 |
 | [Ribe](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fribe) | 2026-12-19 01:58 | 0 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Mainz](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fmainz) | 2026-12-19 01:55 | 48 |
 | [Érd](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Ferd) | 2026-12-19 01:55 | 3 |
 | [Várpalota](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fvarpalota) | 2026-12-19 01:55 | 3 |
-| [Kuressaare](https://bl0ck154.github.io/wolt-discount-monitor/?city=est%2Fkuressaare) | 2026-12-19 01:54 | 5 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
