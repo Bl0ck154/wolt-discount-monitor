@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**241 cities with stored snapshots**, including **37 updated within 24 hours** as of 2026-12-19 13:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**244 cities with stored snapshots**, including **40 updated within 24 hours** as of 2026-12-19 13:21 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Decin](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fdecin) | 2026-12-19 13:21 | 6 |
+| [Telavi](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Ftelavi) | 2026-12-19 13:21 | 2 |
+| [Hella](https://bl0ck154.github.io/wolt-discount-monitor/?city=isl%2Fhella) | 2026-12-19 13:21 | 0 |
 | [Podstrana](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fpodstrana) | 2026-12-19 13:19 | 0 |
 | [Zlatibor](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fzlatibor) | 2026-12-19 13:19 | 4 |
 | [Koprivnica](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fkoprivnica) | 2026-12-19 13:19 | 3 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Solin](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fsolin) | 2026-12-19 13:18 | 59 |
 | [Korsør](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fkorsoer) | 2026-12-19 13:18 | 3 |
 | [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-19 13:17 | 291 |
-| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-19 13:17 | 341 |
-| [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-19 13:16 | 503 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-19 13:16 | 215 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
