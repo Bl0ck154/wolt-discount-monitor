@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**255 cities with stored snapshots**, including **41 updated within 24 hours** as of 2026-12-19 19:47 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**256 cities with stored snapshots**, including **42 updated within 24 hours** as of 2026-12-19 19:48 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Liptovský Hrádok](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fliptovsky-hradok) | 2026-12-19 19:48 | 8 |
 | [Varberg](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fvarberg) | 2026-12-19 19:47 | 3 |
 | [Münster](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fmunster) | 2026-12-19 19:45 | 29 |
 | [Trencin Grape Festival](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrencin-grape-festival) | 2026-12-19 19:45 | 4 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Horsens](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhorsens) | 2026-12-19 18:41 | 6 |
 | [Orivesi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Forivesi) | 2026-12-19 18:41 | 3 |
 | [Ytre Enebakk](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fytre-enebakk) | 2026-12-19 18:41 | 0 |
-| [Vukovar](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fvukovar) | 2026-12-19 13:24 | 3 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
