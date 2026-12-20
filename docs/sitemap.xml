@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/hun/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/kaz/</loc>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/nor/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/pol/</loc>
@@ -168,6 +168,10 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/oulu/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/munster/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -186,6 +190,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/est/parnu/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/nor/bergen-soer/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/ltu/panevezys/</loc>
@@ -366,6 +374,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hrv/vukovar/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/kiskunhalas/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/kremnica/</loc>
