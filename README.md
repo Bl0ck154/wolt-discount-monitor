@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**269 cities with stored snapshots**, including **28 updated within 24 hours** as of 2026-12-20 14:54 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**269 cities with stored snapshots**, including **28 updated within 24 hours** as of 2026-12-20 16:11 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-20 14:54 | 215 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-20 14:54 | 237 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-20 16:11 | 262 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-20 16:11 | 237 |
 | [Duisburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fduisburg) | 2026-12-20 13:32 | 21 |
 | [Viljandi](https://bl0ck154.github.io/wolt-discount-monitor/?city=est%2Fviljandi) | 2026-12-20 13:32 | 10 |
 | [Sturovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsturovo) | 2026-12-20 13:32 | 2 |
