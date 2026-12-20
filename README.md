@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**266 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-20 13:30 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**269 cities with stored snapshots**, including **28 updated within 24 hours** as of 2026-12-20 13:32 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Duisburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fduisburg) | 2026-12-20 13:32 | 21 |
+| [Viljandi](https://bl0ck154.github.io/wolt-discount-monitor/?city=est%2Fviljandi) | 2026-12-20 13:32 | 10 |
+| [Sturovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsturovo) | 2026-12-20 13:32 | 2 |
 | [Cheb](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fcheb) | 2026-12-20 13:30 | 6 |
 | [Alexandroupoli](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Falexandroupoli) | 2026-12-20 13:30 | 17 |
 | [Pribram](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fpribram) | 2026-12-20 13:30 | 7 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Bergen Sør](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fbergen-soer) | 2026-12-20 13:29 | 21 |
 | [Kiskunhalas](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fkiskunhalas) | 2026-12-20 13:28 | 2 |
 | [Wolfsburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fwolfsburg) | 2026-12-20 13:27 | 15 |
-| [Hämeenlinna](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fhameenlinna) | 2026-12-20 13:27 | 11 |
-| [Brandys nad Labem a Stara Boleslav](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fbrandys-nad-labem-a-stara-boleslav) | 2026-12-20 13:27 | 8 |
-| [Ostrava](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fostrava) | 2026-12-20 13:26 | 67 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
