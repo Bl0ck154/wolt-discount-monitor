@@ -120,14 +120,25 @@ export function createNotificationHandler({secret,statePath}={}){
     const chat=q.message?.chat;
     const match=/^wc:([\w-]{22}):([01]):([\w-]{16})$/.exec(q.data??"");
     const answer=text=>respond(200,{method:"answerCallbackQuery",callback_query_id:q.id,text});
-    if(!chat || !match || !equal(match[3],mac(secret,chat.id,match[1],match[2])))return answer("Кнопка недоступна.");
+    const messageId=q.message?.message_id;
+    if(!chat || !Number.isSafeInteger(messageId) || messageId<=0 || !match || !equal(match[3],mac(secret,chat.id,match[1],match[2])))return answer("Кнопка недоступна.");
     const allowed=await mutate(state=>{
-      const admin=state.admins?.[key(chat.id)];
+      const chatKey=key(chat.id);
+      const admin=state.admins?.[chatKey];
       if(!admin || admin.until<Date.now() || !admin.users.includes(String(q.from?.id)))return false;
-      state[key(chat.id)]={...state[key(chat.id)],[match[1]]:match[2]==="1"};
+      const consumed=state.consumed?.[chatKey]??[];
+      if(!consumed.includes(messageId)){
+        state[chatKey]={...state[chatKey],[match[1]]:match[2]==="1"};
+        // Keep recent consumed messages across restarts. A retry or competing
+        // click on the same message must not undo the first selection.
+        state.consumed={...state.consumed,[chatKey]:[...consumed,messageId].slice(-1024)};
+      }
       return true;
     });
     if(!allowed)return answer("Лише адміністратори можуть змінювати сповіщення.");
-    return answer(match[2]==="1"?"🔔 Сповіщення увімкнено.":"🔕 Сповіщення вимкнено.");
+    // Telegram can execute one Bot API method from the webhook response.
+    // Remove the keyboard instead of merely showing a callback toast.
+    // On repeated delivery, retry removing it without changing preferences.
+    return respond(200,{method:"editMessageReplyMarkup",chat_id:chat.id,message_id:messageId,reply_markup:{inline_keyboard:[]}});
   };
 }
