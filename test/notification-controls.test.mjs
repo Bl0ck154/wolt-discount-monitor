@@ -14,7 +14,7 @@ test("Authenticated group/channel controls persist and reject non-admin callback
   assert.equal(await handler(req,res,path),true);return {status,data};
  }
  const buttons=cityButtons({id:"deu/frankfurt"},"-100123",secret).inline_keyboard[0];
- const update=(b,from=123)=>({callback_query:{id:"q",data:b.callback_data,from:{id:from},message:{chat:{id:-100123,type:"channel"}}}});
+ const update=(b,from=123,messageId=42)=>({callback_query:{id:"q",data:b.callback_data,from:{id:from},message:{message_id:messageId,chat:{id:-100123,type:"channel"}}}});
  const tg={"x-telegram-bot-api-secret-token":secret},auth={authorization:"Bearer "+secret};
  const prefs=()=>call("/api/telegram/preferences",{chat:"@example_channel"},auth);
  try{
@@ -22,15 +22,22 @@ test("Authenticated group/channel controls persist and reject non-admin callback
   assert.equal((await call("/api/telegram/webhook",update(buttons[0]))).status,403);
   assert.equal((await call("/api/telegram/configure",{ref:"@example_channel",chatId:"-100123",admins:["123"]},auth)).status,200);
   assert.equal((await prefs()).data.controlChatId,"-100123");
-  await call("/api/telegram/webhook",update(buttons[0],456),tg);
+  const denied=await call("/api/telegram/webhook",update(buttons[0],456),tg);
+  assert.equal(denied.data.method,"answerCallbackQuery");
   assert.deepEqual((await prefs()).data.preferences,{});
-  await call("/api/telegram/webhook",update(buttons[0]),tg);
+  const result=await call("/api/telegram/webhook",update(buttons[0]),tg);
+  assert.deepEqual(result.data,{method:"editMessageReplyMarkup",chat_id:-100123,message_id:42,reply_markup:{inline_keyboard:[]}});
   handler=createNotificationHandler({secret,statePath});
   const p=(await prefs()).data.preferences;
   assert.equal(enabledFor("deu/frankfurt",true,p),false);
   assert.equal(enabledFor("ltu/vilnius",true,p),true);
   assert.deepEqual((await call("/api/telegram/preferences",{chat:"456"},auth)).data.preferences,{});
-  await call("/api/telegram/webhook",update(buttons[1]),tg);
+  const replay=await call("/api/telegram/webhook",update(buttons[1]),tg);
+  assert.deepEqual(replay.data,result.data);
+  assert.equal(enabledFor("deu/frankfurt",true,(await prefs()).data.preferences),false);
+  const next=await call("/api/telegram/webhook",update(buttons[1],123,43),tg);
+  assert.equal(next.data.method,"editMessageReplyMarkup");
+  assert.equal(next.data.message_id,43);
   assert.equal(enabledFor("deu/frankfurt",false,(await prefs()).data.preferences),true);
  }finally{await rm(dir,{recursive:true,force:true});}
 });
