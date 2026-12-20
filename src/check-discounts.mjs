@@ -1,3 +1,4 @@
+import { enabledFor, notificationPreferences } from "./notification-controls.mjs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import { CACHE_TTL_MS, CITY, PATHS, cityDataPaths, cityKey, cityLabel, isDefaultCity, notificationsEnabledFor } from "./config.mjs";
@@ -21,6 +22,7 @@ import {
 } from "./public-snapshot.mjs";
 
 async function main() {
+  const preferences = await notificationPreferences();
   const catalog = await loadOrFetchCityCatalog();
   const cities = catalog.cities ?? [];
   const selectedCityIds = cityIdsToCheck(cities);
@@ -36,7 +38,7 @@ async function main() {
   const concurrency = Number.isInteger(requestedParallelism)
     ? Math.max(1, Math.min(3, requestedParallelism)) : 1;
   const { results, failures } = await runCityScans(
-    selectedCities, checkCity, { concurrency },
+    selectedCities, (city) => checkCity(city, preferences), { concurrency },
   );
   for (const failure of failures) {
     console.error("City scan failed (" + failure.cityId.id + "): " + failure.error.message);
@@ -58,9 +60,9 @@ async function main() {
   }, null, 2));
 }
 
-async function checkCity(city) {
+async function checkCity(city, preferences) {
   const paths = cityDataPaths(city);
-  const notificationsEnabled = notificationsEnabledFor(city);
+  const notificationsEnabled = enabledFor(city.id, notificationsEnabledFor(city), preferences);
   const previousRaw = (await readJsonIfExists(paths.latest)) ?? (isDefaultCity(city) ? await readJsonIfExists(PATHS.latest) : null);
   const previous = previousRaw ? compactSnapshot(previousRaw) : null;
   const notifiedRaw = compactNotifiedState((await readJsonIfExists(paths.notified)) ?? { activeOffers: [] });
@@ -172,7 +174,7 @@ async function checkCity(city) {
       ended: endedNotified,
       allAppeared: changes.appeared.length,
       allDisappeared: changes.disappeared.length,
-    }));
+    }), city);
   }
 
   if (shouldNotify && telegram.skipped === false) {

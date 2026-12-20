@@ -1,3 +1,4 @@
+import { createNotificationHandler } from "./notification-controls.mjs";
 import { createHash } from "node:crypto";
 import { createServer } from "node:http";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -38,6 +39,7 @@ const refreshPool = new TaskPool({
   name: "Wolt refresh",
 });
 
+const notificationHandler = createNotificationHandler({secret:process.env.WOLT_NOTIFICATION_SECRET,statePath:process.env.WOLT_NOTIFICATION_STATE_PATH});
 const server = createServer((request, response) => {
   handleRequest(request, response).catch((error) => {
     console.error(error);
@@ -63,6 +65,7 @@ async function handleRequest(request, response) {
 
   const url = new URL(request.url, `http://${request.headers.host ?? "localhost"}`);
   const pathname = decodeURIComponent(url.pathname);
+  if (await notificationHandler(request, response, pathname)) return;
 
   if (request.method === "GET" && pathname === "/health") {
     sendJson(request, response, 200, {
