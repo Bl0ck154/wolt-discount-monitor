@@ -7,6 +7,6 @@ const current=await telegramApi(token,"getWebhookInfo");
 if(current.url && current.url!==url)throw new Error("Existing unrelated webhook; no changes made");
 const settings=await syncNotificationChat({base,secret,chat,token});
 await telegramApi(token,"setWebhook",{url,secret_token:secret,allowed_updates:["callback_query"],drop_pending_updates:false});
-await sendTelegramMessage("📍 <b>Frankfurt</b> — сповіщення",{id:"deu/frankfurt"},settings.controlChatId);
-await sendTelegramMessage("📍 <b>Vilnius</b> — сповіщення",{id:"ltu/vilnius"},settings.controlChatId);
+await sendTelegramMessage("📍 <b>Frankfurt</b> — notifications",{id:"deu/frankfurt"},settings.controlChatId);
+await sendTelegramMessage("📍 <b>Vilnius</b> — notifications",{id:"ltu/vilnius"},settings.controlChatId);
 console.log("Telegram controls sent");
