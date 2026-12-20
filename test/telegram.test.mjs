@@ -30,11 +30,11 @@ test("Telegram starts with grouped added/ended summary and ranks best first", ()
     ],
   });
 
-  assert.ok(text.startsWith('📍 <a href="https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius"><b>Vilnius</b></a>\n' + "➕ <b>2 нові</b> · ➖ <b>1 завершилась</b>"));
+  assert.ok(text.startsWith('📍 <a href="https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius"><b>Vilnius</b></a>\n' + "➕ <b>2 new</b> · ➖ <b>1 ended</b>"));
   assert.ok(text.indexOf("Chain") < text.indexOf("Market"));
-  assert.match(text, /2 локацій/);
-  assert.doesNotMatch(text, /(?:рейтинг за реальною вигодою|81\/100|дуже вигідно)/);
-  assert.ok(text.indexOf("Нові вигідні пропозиції") < text.indexOf("Завершилися"));
+  assert.match(text, /2 locations/);
+  assert.doesNotMatch(text, /(?:value rating|81\/100|great value)/);
+  assert.ok(text.indexOf("New deals") < text.indexOf("Ended deals"));
 });
 
 test("Nuremberg Telegram alerts are identified by city", () => {

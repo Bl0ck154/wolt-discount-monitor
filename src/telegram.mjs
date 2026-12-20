@@ -50,27 +50,27 @@ export function formatTelegramMessage(notification) {
   ];
 
   if (appearedGroups.length) {
-    lines.push("", "<b>🔥 Нові вигідні пропозиції</b>");
+    lines.push("", "<b>🔥 New deals</b>");
     for (const group of appearedGroups.slice(0, MAX_NEW_GROUPS)) {
       lines.push(formatOfferGroup(group, false));
     }
     if (appearedGroups.length > MAX_NEW_GROUPS) {
-      lines.push(`…і ще ${appearedGroups.length - MAX_NEW_GROUPS} нових.`);
+      lines.push(`…and ${appearedGroups.length - MAX_NEW_GROUPS} more.`);
     }
   }
 
   if (endedGroups.length) {
-    lines.push("", "<b>Завершилися</b>");
+    lines.push("", "<b>Ended deals</b>");
     for (const group of endedGroups.slice(0, MAX_ENDED_GROUPS)) {
       lines.push(formatOfferGroup(group, true));
     }
     if (endedGroups.length > MAX_ENDED_GROUPS) {
-      lines.push(`…і ще ${endedGroups.length - MAX_ENDED_GROUPS} завершених.`);
+      lines.push(`…and ${endedGroups.length - MAX_ENDED_GROUPS} more.`);
     }
   }
 
   if (!appearedGroups.length && !endedGroups.length) {
-    lines.push("", "Нових пропозицій, що проходять поріг вигоди, немає.");
+    lines.push("", "No new deals meet the savings threshold.");
   }
 
   return lines.join("\n");
@@ -99,7 +99,7 @@ function formatOfferGroup(group, ended) {
   const offer = group.offer;
   const venueName = formatVenueLink(group.rootName, offer.venue?.link);
   const offerText = escapeHtml(offer.text);
-  const locationCount = group.offers.length > 1 ? ` · ${group.offers.length} локацій` : "";
+  const locationCount = group.offers.length > 1 ? ` · ${group.offers.length} locations` : "";
   const score = offerValueScore(offer);
   const icon = ended ? "❌" : tierIcon(offer.valueTier ?? offer.value?.tier, score);
 
@@ -118,14 +118,14 @@ function tierIcon(tier, score) {
 }
 
 function newCountLabel(count) {
-  if (count === 1) return "1 нова";
-  if (count >= 2 && count <= 4) return `${count} нові`;
-  return `${count} нових`;
+  if (count === 1) return "1 new";
+  if (count >= 2 && count <= 4) return `${count} new`;
+  return `${count} new`;
 }
 
 function endedCountLabel(count) {
-  if (count === 1) return "1 завершилась";
-  return `${count} завершились`;
+  if (count === 1) return "1 ended";
+  return `${count} ended`;
 }
 
 function formatVenueLink(name, link) {

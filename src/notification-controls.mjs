@@ -21,7 +21,7 @@ export function cityButtons(city,chat,secret) {
   if(!city?.id || !numericChat(chat) || !secret)return undefined;
   const id=key(city.id);
   const button=(action,text)=>({text,callback_data:["wc",id,action,mac(secret,chat,id,action)].join(":")});
-  return {inline_keyboard:[[button("0","🔕 Вимкнути місто"),button("1","🔔 Увімкнути")]]};
+  return {inline_keyboard:[[button("0","🔕 Mute city"),button("1","🔔 Unmute city")]]};
 }
 
 async function settingsRequest(base,secret,route,body,fetchImpl) {
@@ -120,14 +120,14 @@ export function createNotificationHandler({secret,statePath}={}){
     const chat=q.message?.chat;
     const match=/^wc:([\w-]{22}):([01]):([\w-]{16})$/.exec(q.data??"");
     const answer=text=>respond(200,{method:"answerCallbackQuery",callback_query_id:q.id,text});
-    if(!chat || !match || !equal(match[3],mac(secret,chat.id,match[1],match[2])))return answer("Кнопка недоступна.");
+    if(!chat || !match || !equal(match[3],mac(secret,chat.id,match[1],match[2])))return answer("This button is unavailable.");
     const allowed=await mutate(state=>{
       const admin=state.admins?.[key(chat.id)];
       if(!admin || admin.until<Date.now() || !admin.users.includes(String(q.from?.id)))return false;
       state[key(chat.id)]={...state[key(chat.id)],[match[1]]:match[2]==="1"};
       return true;
     });
-    if(!allowed)return answer("Лише адміністратори можуть змінювати сповіщення.");
-    return answer(match[2]==="1"?"🔔 Сповіщення увімкнено.":"🔕 Сповіщення вимкнено.");
+    if(!allowed)return answer("Only administrators can change notifications.");
+    return answer(match[2]==="1"?"🔔 Notifications enabled.":"🔕 Notifications muted.");
   };
 }
