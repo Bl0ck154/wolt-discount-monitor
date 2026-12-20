@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**258 cities with stored snapshots**, including **45 updated within 24 hours** as of 2026-12-20 01:13 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**258 cities with stored snapshots**, including **29 updated within 24 hours** as of 2026-12-20 03:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Regensburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fregensburg) | 2026-12-20 01:13 | 34 |
-| [Ostrava](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fostrava) | 2026-12-20 01:13 | 67 |
-| [Martin](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fmartin) | 2026-12-20 01:13 | 5 |
+| [Ostrava](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fostrava) | 2026-12-20 03:23 | 67 |
+| [Martin](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fmartin) | 2026-12-20 03:23 | 5 |
+| [Regensburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fregensburg) | 2026-12-20 03:23 | 34 |
 | [Liptovský Hrádok](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fliptovsky-hradok) | 2026-12-19 19:48 | 8 |
 | [Varberg](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fvarberg) | 2026-12-19 19:47 | 3 |
 | [Münster](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fmunster) | 2026-12-19 19:45 | 29 |
