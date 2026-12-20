@@ -4,7 +4,7 @@ import { normalizeOfferText } from "./offer-value.mjs";
 const MAX_NEW_GROUPS = 15;
 const MAX_ENDED_GROUPS = 10;
 
-export async function sendTelegramMessage(text, city) {
+export async function sendTelegramMessage(text, city, controlChatId) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
 
@@ -24,7 +24,7 @@ export async function sendTelegramMessage(text, city) {
       text,
       parse_mode: "HTML",
       disable_web_page_preview: true,
-      reply_markup: cityButtons(city, chatId, process.env.WOLT_NOTIFICATION_SECRET),
+      reply_markup: cityButtons(city, controlChatId, process.env.WOLT_NOTIFICATION_SECRET),
     }),
   });
 
