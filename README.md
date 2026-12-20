@@ -47,20 +47,20 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**258 cities with stored snapshots**, including **29 updated within 24 hours** as of 2026-12-20 03:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**258 cities with stored snapshots**, including **17 updated within 24 hours** as of 2026-12-20 13:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-20 13:23 | 281 |
+| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-20 13:23 | 338 |
+| [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-20 13:23 | 502 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-20 13:23 | 215 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-20 13:22 | 242 |
 | [Ostrava](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fostrava) | 2026-12-20 03:23 | 67 |
 | [Martin](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fmartin) | 2026-12-20 03:23 | 5 |
 | [Regensburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fregensburg) | 2026-12-20 03:23 | 34 |
 | [Liptovský Hrádok](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fliptovsky-hradok) | 2026-12-19 19:48 | 8 |
 | [Varberg](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fvarberg) | 2026-12-19 19:47 | 3 |
-| [Münster](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fmunster) | 2026-12-19 19:45 | 29 |
-| [Trencin Grape Festival](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrencin-grape-festival) | 2026-12-19 19:45 | 4 |
-| [Molde](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fmolde) | 2026-12-19 19:45 | 9 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-19 19:44 | 213 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-19 19:44 | 248 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
