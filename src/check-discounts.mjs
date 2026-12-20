@@ -22,7 +22,7 @@ import {
 } from "./public-snapshot.mjs";
 
 async function main() {
-  const preferences = await notificationPreferences();
+  const settings = await notificationPreferences();
   const catalog = await loadOrFetchCityCatalog();
   const cities = catalog.cities ?? [];
   const selectedCityIds = cityIdsToCheck(cities);
@@ -38,7 +38,7 @@ async function main() {
   const concurrency = Number.isInteger(requestedParallelism)
     ? Math.max(1, Math.min(3, requestedParallelism)) : 1;
   const { results, failures } = await runCityScans(
-    selectedCities, (city) => checkCity(city, preferences), { concurrency },
+    selectedCities, (city) => checkCity(city, settings), { concurrency },
   );
   for (const failure of failures) {
     console.error("City scan failed (" + failure.cityId.id + "): " + failure.error.message);
@@ -62,7 +62,7 @@ async function main() {
 
 async function checkCity(city, preferences) {
   const paths = cityDataPaths(city);
-  const notificationsEnabled = enabledFor(city.id, notificationsEnabledFor(city), preferences);
+  const notificationsEnabled = settings.available && enabledFor(city.id, notificationsEnabledFor(city), settings.preferences);
   const previousRaw = (await readJsonIfExists(paths.latest)) ?? (isDefaultCity(city) ? await readJsonIfExists(PATHS.latest) : null);
   const previous = previousRaw ? compactSnapshot(previousRaw) : null;
   const notifiedRaw = compactNotifiedState((await readJsonIfExists(paths.notified)) ?? { activeOffers: [] });
@@ -174,7 +174,7 @@ async function checkCity(city, preferences) {
       ended: endedNotified,
       allAppeared: changes.appeared.length,
       allDisappeared: changes.disappeared.length,
-    }), city);
+    }), city, settings.controlChatId);
   }
 
   if (shouldNotify && telegram.skipped === false) {
