@@ -23,13 +23,7 @@ on:
         default: false
         type: boolean
 
-  # Five UTC checks for Vilnius and Frankfurt; the first adds Berlin, Warsaw and Prague.
-  schedule:
-    - cron: "19 7 * * *"
-    - cron: "49 8 * * *"
-    - cron: "22 11 * * *"
-    - cron: "29 14 * * *"
-    - cron: "11 16 * * *"
+  # Scheduled dispatch is owned by the host timer.
 
 permissions:
   contents: write
@@ -81,7 +75,7 @@ jobs:
           FORCE_WRITE: ${{ inputs.force_refresh && 'true' || 'false' }}
           WOLT_SCAN_CONCURRENCY: ${{ inputs.parallel_scan && '3' || '1' }}
           WOLT_REFRESH_CITY_CATALOG: "false"
-          WOLT_CITIES: ${{ inputs.cities || (github.event.schedule == '19 7 * * *' && 'ltu/vilnius,deu/frankfurt,deu/berlin,pol/warsaw,cze/prague' || 'ltu/vilnius,deu/frankfurt') }}
+          WOLT_CITIES: ${{ inputs.cities || 'ltu/vilnius,deu/frankfurt' }}
           WOLT_ALL_CITIES: ${{ inputs.all_cities }}
         run: node src/check-discounts.mjs
 
