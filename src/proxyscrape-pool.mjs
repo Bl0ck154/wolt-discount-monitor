@@ -525,10 +525,9 @@ function destroyDispatcher(dispatcher) {
 }
 
 function shouldTryAnotherProxy(error) {
+  if (error?.statusCode === 403 || error?.statusCode === 429) return false;
   return error?.retryable === true ||
-    error?.statusCode === 403 ||
     error?.statusCode === 407 ||
-    error?.statusCode === 429 ||
     error?.name === "TimeoutError" ||
     error?.name === "AbortError" ||
     error instanceof TypeError;

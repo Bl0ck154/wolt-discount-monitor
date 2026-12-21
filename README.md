@@ -300,3 +300,4 @@ Released under the [`MIT License`](LICENSE).
   ·
   <a href="https://github.com/Bl0ck154/wolt-discount-monitor/issues"><strong>Report an issue</strong></a>
 </div>
+The live collection process enforces a global Wolt request interval and pauses all city refreshes after explicit upstream restrictions. The publisher endpoint is provided via a masked Actions secret; published browser configuration stays static-first.

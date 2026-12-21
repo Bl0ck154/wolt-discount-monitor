@@ -1,4 +1,5 @@
 import { CACHE_TTL_MS, CITY, WOLT_HEADERS } from "./config.mjs";
+import { createUpstreamGuard, isUpstreamRestriction, isWoltUpstream } from "./upstream-guard.mjs";
 import {
   buildProxyScrapeListUrl,
   fetchViaHealthyProxy,
@@ -12,6 +13,13 @@ export { buildProxyScrapeListUrl, parseProxyScrapeList };
 let proxyAgent = null;
 let proxyAgentUrl = null;
 let proxyFetchImpl = null;
+const upstreamGuard = createUpstreamGuard({
+  minIntervalMs: Math.max(1000, nonNegativeNumber(process.env.WOLT_UPSTREAM_MIN_INTERVAL_MS, 1000)),
+});
+function guardedRequest(url, options, work) {
+  const guard = options.upstreamGuard ?? (isWoltUpstream(url) ? upstreamGuard : null);
+  return guard ? guard.run(work) : work();
+}
 
 export function endpoints({ lat = CITY.lat, lon = CITY.lon } = {}) {
   return {
@@ -34,8 +42,9 @@ export async function fetchJson(url, options = {}) {
     try {
       if (!forceProxy && proxyMode === "proxy-first" && isProxyScrapeEnabled(options)) {
         try {
-          return await tryProxyScrapeFallback(url, { headers: options.headers, timeoutMs, options });
+          return await guardedRequest(url, options, () => tryProxyScrapeFallback(url, { headers: options.headers, timeoutMs, options }));
         } catch (proxyPrimaryError) {
+          if (isUpstreamRestriction(proxyPrimaryError)) throw proxyPrimaryError;
           console.warn(`Proxy-first Wolt request failed; trying direct transport: ${proxyPrimaryError.message}`);
         }
       }
@@ -53,11 +62,11 @@ export async function fetchJson(url, options = {}) {
       }
 
       try {
-        return await fetchJsonOnce(url, {
+        return await guardedRequest(url, options, () => fetchJsonOnce(url, {
           fetchImpl,
           timeoutMs,
           headers: options.headers,
-        });
+        }));
       } catch (directError) {
         if (!shouldTryProxyFallback(directError)) {
           throw directError;
@@ -73,7 +82,7 @@ export async function fetchJson(url, options = {}) {
       }
     } catch (error) {
       lastError = error;
-      if (attempt >= maxAttempts || !isRetryableFetchError(error)) {
+      if (isUpstreamRestriction(error) || attempt >= maxAttempts || !isRetryableFetchError(error)) {
         throw error;
       }
 
@@ -99,18 +108,18 @@ async function tryConfiguredFallbacks(url, { directError, fetchImpl, timeoutMs, 
 
   const staticProxyTransport = options.proxyDispatcher !== undefined
     ? (options.proxyDispatcher ? { dispatcher: options.proxyDispatcher, fetchImpl } : null)
-    : await configuredStaticProxyTransport();
+    : await configuredStaticProxyTransport(url);
 
   if (staticProxyTransport?.dispatcher) {
     attemptedFallback = true;
     console.warn(`Direct Wolt request failed; trying configured static proxy: ${directError.message}`);
     try {
-      return await fetchJsonOnce(url, {
+      return await guardedRequest(url, options, () => fetchJsonOnce(url, {
         fetchImpl: staticProxyTransport.fetchImpl ?? fetchImpl,
         timeoutMs,
         headers,
         dispatcher: staticProxyTransport.dispatcher,
-      });
+      }));
     } catch (error) {
       lastError = error;
       if (!shouldTryAnotherProxy(error)) throw error;
@@ -123,7 +132,7 @@ async function tryConfiguredFallbacks(url, { directError, fetchImpl, timeoutMs, 
   if (proxyScrapeEnabled) {
     attemptedFallback = true;
     try {
-      return await tryProxyScrapeFallback(url, { headers, timeoutMs, options });
+      return await guardedRequest(url, options, () => tryProxyScrapeFallback(url, { headers, timeoutMs, options }));
     } catch (error) {
       lastError = error;
       if (!shouldTryAnotherProxy(error)) throw error;
@@ -169,8 +178,10 @@ async function parseJsonResponse(response, sourceLabel) {
   throw httpError;
 }
 
-async function configuredStaticProxyTransport() {
+async function configuredStaticProxyTransport(targetUrl) {
   const url = String(process.env.WOLT_PROXY_URL ?? "").trim();
+  const allowed = String(process.env.WOLT_PROXY_TARGET_HOSTS ?? "").split(",").map(x=>x.trim()).filter(Boolean);
+  if (allowed.length && !allowed.includes(new URL(targetUrl).hostname)) return null;
   if (!url) return null;
 
   if (!proxyAgent || proxyAgentUrl !== url) {
@@ -227,6 +238,7 @@ export function getWoltProxyStatus() {
     mode: normalizeProxyMode(process.env.WOLT_PROXY_MODE),
     configured: hasConfiguredWoltProxy(),
     proxyScrape: getProxyScrapeStatus(),
+    upstream: upstreamGuard.status(),
   };
 }
 
@@ -257,15 +269,12 @@ export function hasConfiguredWoltProxy() {
 }
 
 function shouldTryProxyFallback(error) {
-  return error?.statusCode === 403 || isNetworkFetchError(error);
+  return !isUpstreamRestriction(error) && isNetworkFetchError(error);
 }
 
 function shouldTryAnotherProxy(error) {
-  return error?.retryable === true ||
-    error?.statusCode === 403 ||
-    error?.statusCode === 407 ||
-    error?.statusCode === 429 ||
-    isNetworkFetchError(error);
+  return !isUpstreamRestriction(error) && (error?.retryable === true ||
+    error?.statusCode === 407 || isNetworkFetchError(error));
 }
 
 export function collectVenueItems(payload) {
