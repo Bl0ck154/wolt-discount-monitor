@@ -47,20 +47,20 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**269 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-20 19:57 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**269 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-21 02:26 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-20 19:57 | 214 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-20 19:57 | 242 |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-21 02:25 | 270 |
+| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-21 02:25 | 329 |
+| [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-21 02:25 | 503 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-21 02:25 | 214 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-21 02:25 | 215 |
 | [Duisburg](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fduisburg) | 2026-12-20 13:32 | 21 |
 | [Viljandi](https://bl0ck154.github.io/wolt-discount-monitor/?city=est%2Fviljandi) | 2026-12-20 13:32 | 10 |
 | [Sturovo](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsturovo) | 2026-12-20 13:32 | 2 |
 | [Cheb](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fcheb) | 2026-12-20 13:30 | 6 |
 | [Alexandroupoli](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Falexandroupoli) | 2026-12-20 13:30 | 17 |
-| [Pribram](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fpribram) | 2026-12-20 13:30 | 7 |
-| [Oulu](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Foulu) | 2026-12-20 13:29 | 30 |
-| [Bergen Sør](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fbergen-soer) | 2026-12-20 13:29 | 21 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
