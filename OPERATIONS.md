@@ -21,6 +21,7 @@ Configure under **Settings → Secrets and variables → Actions → Secrets**:
 | `TELEGRAM_BOT_TOKEN` | Yes for production alerts | Telegram Bot API token |
 | `TELEGRAM_CHAT_ID` | Yes for production alerts | Target Telegram chat or channel id |
 | `WOLT_NOTIFICATION_SECRET` | Yes | Shared authentication for the live monitor and notification controls |
+| `WOLT_API_BASE_URL` | Yes | HTTPS publisher endpoint (masked in public workflow logs) |
 
 Never commit secret values to Git.
 
@@ -30,7 +31,6 @@ Configure under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Recommended value | Purpose |
 |---|---:|---|
-| `WOLT_API_BASE_URL` | HTTPS live API origin | Used by the publisher; Pages remains static-first |
 | `WOLT_API_CACHE_TTL_HOURS` | `1` | Live API per-city refresh floor |
 | `WOLT_CACHE_TTL_HOURS` | `1` | Scheduled updater snapshot cache lifetime |
 | `WOLT_API_TIMEOUT_MS` | `30000` | Timeout for one Wolt request attempt |
@@ -51,7 +51,7 @@ A blank or missing numeric variable falls back to the application default. In pa
 
 ### Public configuration warning
 
-`WOLT_API_BASE_URL` is not a secret. The publishing workflow uses it for authenticated requests, while Pages keeps its public configuration empty. A browser cannot call an API without learning its public origin. To avoid exposing a private server address, publish the API through an appropriate public HTTPS endpoint.
+Keep the API origin in the repository secret so public hosted runner logs mask it. Pages keeps its public configuration empty.
 
 ## API server environment
 
@@ -73,6 +73,7 @@ WOLT_API_RETRY_JITTER_MS=5000
 WOLT_API_REFRESH_CONCURRENCY=4
 WOLT_API_REFRESH_QUEUE_LIMIT=1000
 WOLT_API_BETWEEN_ENDPOINTS_MS=1000
+WOLT_UPSTREAM_MIN_INTERVAL_MS=1000
 ```
 
 Bind Node to loopback and publish HTTPS through a reverse proxy. Do not expose the Node port directly.
@@ -109,3 +110,5 @@ Keep the following outside Git:
 Self-hosted runner metadata is printed by GitHub before workflow steps run. Use generic machine names, runner names, and service-account names on hosts attached to a public repository so system logs do not reveal personal device or account names.
 
 Public project identifiers, GitHub Pages URLs, generic runner labels, and documented environment-variable names are not secrets.
+
+The live API globally spaces Wolt requests and pauses all city refreshes on HTTP 429 (at least one minute, honoring Retry-After) or HTTP 403 (at least fifteen minutes). Explicit upstream restrictions are never retried via another proxy; connection failures may use an approved shared transport. Cache remains available during cooldown.

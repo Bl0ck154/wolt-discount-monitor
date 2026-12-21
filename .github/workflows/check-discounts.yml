@@ -69,7 +69,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WOLT_NOTIFICATION_SECRET: ${{ secrets.WOLT_NOTIFICATION_SECRET }}
-          WOLT_API_BASE_URL: ${{ vars.WOLT_API_BASE_URL }}
+          WOLT_API_BASE_URL: ${{ secrets.WOLT_API_BASE_URL }}
           TELEGRAM_ALLOW_SKIP: ${{ vars.TELEGRAM_ALLOW_SKIP }}
           MIN_VALUE_SCORE: ${{ vars.MIN_VALUE_SCORE }}
           MIN_GROCERY_PERCENT: ${{ vars.MIN_GROCERY_PERCENT }}

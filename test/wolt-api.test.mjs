@@ -68,13 +68,13 @@ test("fetchJson does not retry permanent HTTP failures", async () => {
   assert.equal(calls, 1);
 });
 
-test("fetchJson falls back to proxy dispatcher after a direct 403", async () => {
+test("fetchJson falls back to proxy dispatcher after a network failure", async () => {
   const proxyDispatcher = { name: "proxy" };
   const calls = [];
   const fetchImpl = async (_url, options) => {
     calls.push(options.dispatcher ?? null);
     if (!options.dispatcher) {
-      return new Response("blocked", { status: 403, statusText: "Forbidden" });
+      throw new TypeError("network down");
     }
     return new Response('{"ok":true}', { status: 200 });
   };
@@ -116,7 +116,7 @@ test("fetchJson can use an injected ProxyScrape pool", async () => {
   let proxiedCalls = 0;
   const directFetch = async () => {
     directCalls += 1;
-    return new Response("blocked", { status: 403, statusText: "Forbidden" });
+    throw new TypeError("network down");
   };
   const proxyFetch = async (_url, options) => {
     proxiedCalls += 1;

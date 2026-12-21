@@ -19,7 +19,7 @@ test("production updater keeps the normal monitor path dependency-free", async (
   assert.ok(workflow.includes("if: needs.cloud.outputs.changed == 'true'"), "Pages should run only when data changed");
   assert.doesNotMatch(workflow, /run: npm ci/, "production monitor must not depend on npm registry availability");
   assert.doesNotMatch(workflow, /SCRAPERAPI/i);
-  assert.ok(workflow.includes("WOLT_API_BASE_URL:"));
+  assert.ok(workflow.includes("WOLT_API_BASE_URL: ${{ secrets.WOLT_API_BASE_URL }}"));
   assert.ok(workflow.includes("WOLT_NOTIFICATION_SECRET:"));
   assert.doesNotMatch(workflow, /Wolt connectivity preflight/, "avoid a spare Wolt request on every scan");
   assert.match(workflow, /WOLT_REFRESH_CITY_CATALOG: "false"/, "reuse Wolt city catalog during normal scans");
@@ -44,6 +44,7 @@ test("direct Wolt fetch loads and runs without installed npm packages", async ()
   try {
     await cp(new URL("../src/wolt-api.mjs", import.meta.url), join(dir, "wolt-api.mjs"));
     await cp(new URL("../src/config.mjs", import.meta.url), join(dir, "config.mjs"));
+    await cp(new URL("../src/upstream-guard.mjs", import.meta.url), join(dir, "upstream-guard.mjs"));
     await cp(new URL("../src/proxyscrape-pool.mjs", import.meta.url), join(dir, "proxyscrape-pool.mjs"));
     await writeFile(join(dir, "package.json"), '{"type":"module"}\n', "utf8");
 
