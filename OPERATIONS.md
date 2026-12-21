@@ -4,13 +4,13 @@ This document describes the production configuration without storing personal ho
 
 ## Runtime topology (server-side collection, hosted publication)
 
-1. GitHub Actions runs `.github/workflows/check-discounts.yml` five times daily, using the GitHub-hosted `ubuntu-latest` runner. No external scheduler or self-hosted runner is required.
+1. An external systemd timer dispatches `.github/workflows/check-discounts.yml` five times daily. Publication uses the GitHub-hosted `ubuntu-latest` runner; no self-hosted runner is required.
 2. The check fetches the catalog and fresh snapshots via authenticated server-side endpoints, runs tests, updates published snapshots, and sends qualifying Telegram alerts according to city preferences. Only the API host contacts Wolt.
 3. Only when the updater commits changed `docs/` data, the `publish` job calls the reusable GitHub Pages workflow `.github/workflows/deploy-pages.yml`. This avoids the limitation where pushes authenticated by `GITHUB_TOKEN` do not trigger other `push` workflows.
 4. GitHub Pages publishes the latest committed data with an explicitly empty `WOLT_API_BASE_URL`. Browsers load snapshots from GitHub Pages, not the previous VPS API.
 5. The city picker indexes discovered cities; only cities with published snapshots can show venue data. Production scheduled checks currently refresh **Vilnius (`ltu/vilnius`) and Frankfurt (`deu/frankfurt`)** five times daily. Telegram alerts are enabled for Vilnius and Frankfurt. The Node server also serves other clients and owns the shared cache and bounded refresh queue.
 
-No Wolt-specific cron or Linux/Windows self-hosted runner should be scheduled externally: doing so duplicates scans. The old `scripts/dispatch-check.sh` and `scripts/trigger-wolt-monitor.sh` are legacy and are not used in production.
+The host timer is the sole scheduled dispatcher and uses `scripts/dispatch-check.sh` in `expanded` or `regular` mode. GitHub cron is disabled to avoid duplicate scans.
 
 ## GitHub Actions secrets
 
@@ -82,16 +82,16 @@ Transport is configured only on the API/runner host. `WOLT_PROXY_MODE` accepts `
 
 ## Scheduling and manual verification
 
-The only production scheduler is the `schedule` trigger in `check-discounts.yml`. GitHub cron expressions use UTC and might run late; all five runs use GitHub-hosted infrastructure.
+The host owns the UTC schedule and dispatches the same hosted workflow. The dispatcher takes a local lock, waits for an active publisher to finish, and records the last successfully dispatched slot. It does not retry an ambiguous dispatch. Use persistent systemd timers and a private state directory; do not print credentials.
 
 You can manually run `Update Wolt discount monitor` under GitHub Actions, choosing a limited set of city IDs. Manual runs also use `ubuntu-latest` and publish changed snapshots. Avoid `all_cities=true` unless intentionally budgeting the large Wolt request volume.
 
-The old VPS scheduler should be disabled independently on its host if it still exists. Do not remove shared Node/API services without checking other consumers.
+Keep only the host timers and manual/visitor-triggered workflow dispatches; do not enable a second cron.
 
 ## Verification
 
 1. `Test` workflow passes on the default branch.
-2. `Update Wolt discount monitor` scheduled run executes job `cloud` on `ubuntu-latest`; no self-hosted job exists.
+2. A timer-triggered `Update Wolt discount monitor` dispatch executes job `cloud` on `ubuntu-latest`; no self-hosted job exists.
 3. When data changes, the `publish` reusable workflow completes and reports the latest GitHub Pages URL.
 4. View the deployed `/config.js`: it must contain `window.WOLT_API_BASE_URL = "";` and must remain static-first.
 5. Verify the site's `/data/latest.json` timestamp advances after a committed Vilnius scan. Telegram alerts continue to come from the GitHub workflow.
@@ -103,7 +103,7 @@ Keep the following outside Git:
 
 - private server hostnames and IP addresses;
 - provider and device names;
-- private schedules outside this repository; public GitHub Actions cron times live in the workflow;
+- private schedules outside this repository;
 - private paths and service names;
 - access tokens, chat ids, keys, and credentials.
 
