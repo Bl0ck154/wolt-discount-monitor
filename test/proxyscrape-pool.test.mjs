@@ -61,7 +61,6 @@ test("proxy-first mode uses ProxyScrape before direct Wolt transport", async () 
     proxyFetchImpl: proxyFetch,
     proxyScrapeProxyAgentFactory: () => ({ destroy() {} }),
     proxyDispatcher: null,
-    scraperApiKey: "",
   });
 
   assert.deepEqual(result, { ok: true, via: "proxy-first" });

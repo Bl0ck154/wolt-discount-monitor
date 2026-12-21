@@ -111,35 +111,6 @@ test("ProxyScrape URL requests HTTPS-capable anonymous HTTP proxies", async () =
   assert.equal(url.searchParams.get("country"), "lt");
 });
 
-test("fetchJson can fall back to ScraperAPI after a direct 403", async () => {
-  const calls = [];
-  const fetchImpl = async (url, options) => {
-    calls.push({ url: String(url), headers: options.headers });
-    if (String(url).startsWith("https://api.scraperapi.com/")) {
-      return new Response('{"ok":true,"via":"scraperapi"}', { status: 200 });
-    }
-    return new Response("blocked", { status: 403, statusText: "Forbidden" });
-  };
-
-  const target = "https://consumer-api.wolt.com/v1/pages/restaurants?lat=54.69&lon=25.26";
-  const result = await fetchJson(target, {
-    maxAttempts: 1,
-    timeoutMs: 1000,
-    fetchImpl,
-    proxyDispatcher: null,
-    proxyScrapeEnabled: false,
-    scraperApiKey: "test-key",
-  });
-
-  assert.deepEqual(result, { ok: true, via: "scraperapi" });
-  assert.equal(calls.length, 2);
-  const scraperUrl = new URL(calls[1].url);
-  assert.equal(scraperUrl.searchParams.get("api_key"), "test-key");
-  assert.equal(scraperUrl.searchParams.get("url"), target);
-  assert.equal(scraperUrl.searchParams.get("keep_headers"), "true");
-  assert.equal(calls[1].headers.Platform, "Web");
-});
-
 test("fetchJson can use an injected ProxyScrape pool", async () => {
   let directCalls = 0;
   let proxiedCalls = 0;
@@ -162,7 +133,6 @@ test("fetchJson can use an injected ProxyScrape pool", async () => {
     proxyScrapeList: ["127.0.0.1:8080"],
     proxyFetchImpl: proxyFetch,
     proxyScrapeProxyAgentFactory: () => ({ destroy() {} }),
-    scraperApiKey: "",
   });
 
   assert.deepEqual(result, { ok: true, via: "proxyscrape" });
@@ -194,7 +164,6 @@ test("fetchJson force-proxy mode bypasses the direct transport", async () => {
     proxyScrapeList: ["127.0.0.1:8080"],
     proxyFetchImpl: proxyFetch,
     proxyScrapeProxyAgentFactory: () => ({ destroy() {} }),
-    scraperApiKey: "",
   });
 
   assert.deepEqual(result, { ok: true, via: "forced-proxy" });
