@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**274 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-21 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**274 cities with stored snapshots**, including **10 updated within 24 hours** as of 2026-12-21 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-21 11:22 | 221 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-21 11:22 | 227 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-21 14:29 | 221 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-21 14:29 | 227 |
 | [Eger](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Feger) | 2026-12-21 09:56 | 0 |
 | [Gjøvik og Raufoss](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fgjoevik-og-raufoss) | 2026-12-21 09:56 | 3 |
 | [Krupina](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fkrupina) | 2026-12-21 09:56 | 3 |
