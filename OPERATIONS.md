@@ -2,13 +2,13 @@
 
 This document describes the production configuration without storing personal hostnames, provider names, device names, IP addresses, private filesystem paths, or exact schedules in the public repository.
 
-## Runtime topology (VPS-independent production)
+## Runtime topology (server-side collection, hosted publication)
 
 1. GitHub Actions runs `.github/workflows/check-discounts.yml` five times daily, using the GitHub-hosted `ubuntu-latest` runner. No external scheduler or self-hosted runner is required.
-2. The check reads Wolt's public endpoints, uses the repository's secret `SCRAPERAPI_API_KEY` as a fallback for blocked GitHub egress, runs tests, updates cached snapshots, and sends qualifying Telegram alerts for Vilnius and Frankfurt.
+2. The check fetches the catalog and fresh snapshots via authenticated server-side endpoints, runs tests, updates published snapshots, and sends qualifying Telegram alerts according to city preferences. Only the API host contacts Wolt.
 3. Only when the updater commits changed `docs/` data, the `publish` job calls the reusable GitHub Pages workflow `.github/workflows/deploy-pages.yml`. This avoids the limitation where pushes authenticated by `GITHUB_TOKEN` do not trigger other `push` workflows.
 4. GitHub Pages publishes the latest committed data with an explicitly empty `WOLT_API_BASE_URL`. Browsers load snapshots from GitHub Pages, not the previous VPS API.
-5. The city picker indexes discovered cities; only cities with published snapshots can show venue data. Production scheduled checks currently refresh **Vilnius (`ltu/vilnius`) and Frankfurt (`deu/frankfurt`)** five times daily. Telegram alerts are enabled for Vilnius and Frankfurt. The optional standalone Node server remains separate and can serve other clients, but it is **not** in the production Pages/Telegram path.
+5. The city picker indexes discovered cities; only cities with published snapshots can show venue data. Production scheduled checks currently refresh **Vilnius (`ltu/vilnius`) and Frankfurt (`deu/frankfurt`)** five times daily. Telegram alerts are enabled for Vilnius and Frankfurt. The Node server also serves other clients and owns the shared cache and bounded refresh queue.
 
 No Wolt-specific cron or Linux/Windows self-hosted runner should be scheduled externally: doing so duplicates scans. The old `scripts/dispatch-check.sh` and `scripts/trigger-wolt-monitor.sh` are legacy and are not used in production.
 
@@ -20,6 +20,7 @@ Configure under **Settings → Secrets and variables → Actions → Secrets**:
 |---|---:|---|
 | `TELEGRAM_BOT_TOKEN` | Yes for production alerts | Telegram Bot API token |
 | `TELEGRAM_CHAT_ID` | Yes for production alerts | Target Telegram chat or channel id |
+| `WOLT_NOTIFICATION_SECRET` | Yes | Shared authentication for the live monitor and notification controls |
 
 Never commit secret values to Git.
 
@@ -29,7 +30,7 @@ Configure under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Recommended value | Purpose |
 |---|---:|---|
-| `WOLT_API_BASE_URL` | unset (deprecated) | Ignored by VPS-free GitHub Pages deployment |
+| `WOLT_API_BASE_URL` | HTTPS live API origin | Used by the publisher; Pages remains static-first |
 | `WOLT_API_CACHE_TTL_HOURS` | `1` | Live API per-city refresh floor |
 | `WOLT_CACHE_TTL_HOURS` | `1` | Scheduled updater snapshot cache lifetime |
 | `WOLT_API_TIMEOUT_MS` | `30000` | Timeout for one Wolt request attempt |
@@ -50,7 +51,7 @@ A blank or missing numeric variable falls back to the application default. In pa
 
 ### Public configuration warning
 
-`WOLT_API_BASE_URL` is not a secret. GitHub Pages writes it into the public `config.js` delivered to browsers. A browser cannot call an API without learning its public origin. To avoid exposing a private server address, publish the API through an appropriate public HTTPS endpoint.
+`WOLT_API_BASE_URL` is not a secret. The publishing workflow uses it for authenticated requests, while Pages keeps its public configuration empty. A browser cannot call an API without learning its public origin. To avoid exposing a private server address, publish the API through an appropriate public HTTPS endpoint.
 
 ## API server environment
 
@@ -76,13 +77,13 @@ WOLT_API_BETWEEN_ENDPOINTS_MS=1000
 
 Bind Node to loopback and publish HTTPS through a reverse proxy. Do not expose the Node port directly.
 
-Transport is configured only on the API/runner host. `WOLT_PROXY_MODE` accepts `direct-first` (default), `proxy-first`, or `proxy-only`. With `WOLT_PROXYSCRAPE_ENABLED=1`, ProxyScrape first downloads HTTPS-capable anonymous/elite candidates, then health-checks them in parallel against `consumer-api.wolt.com` using a deliberately tiny `lat=0&lon=0` response. Only passing IPs enter the request pool. The default target is 20 healthy proxies, minimum usable pool is 8, health TTL is 10 minutes, source refresh is 15 minutes, health-check concurrency is 20, health timeout is 4 seconds, and failed request proxies cool down for 10 minutes. Useful variables are `WOLT_PROXYSCRAPE_TARGET_HEALTHY`, `WOLT_PROXYSCRAPE_MIN_HEALTHY`, `WOLT_PROXYSCRAPE_HEALTH_CONCURRENCY`, `WOLT_PROXYSCRAPE_HEALTH_TIMEOUT_MS`, `WOLT_PROXYSCRAPE_HEALTH_TTL_MS`, `WOLT_PROXYSCRAPE_HEALTH_MAX_CANDIDATES`, `WOLT_PROXYSCRAPE_REFRESH_MS`, `WOLT_PROXYSCRAPE_LIMIT`, `WOLT_PROXYSCRAPE_COUNTRY`, `WOLT_PROXYSCRAPE_MAX_TRIES`, and `WOLT_PROXYSCRAPE_PROXY_TIMEOUT_MS`. Set `WOLT_PROXYSCRAPE_HEALTH_CACHE_FILE` to a writable cache path to preserve the last healthy pool across restarts; the process uses it for fast warm start and schedules a fresh verification. ScraperAPI forwards the original Wolt headers with `keep_headers=true`; optional `SCRAPERAPI_COUNTRY_CODE` selects a country. Keep `WOLT_PROXY_URL` credentials and `SCRAPERAPI_API_KEY` in a root-only environment file or secret store, never in Git.
+Transport is configured only on the API/runner host. `WOLT_PROXY_MODE` accepts `direct-first` (default), `proxy-first`, or `proxy-only`. With `WOLT_PROXYSCRAPE_ENABLED=1`, ProxyScrape first downloads HTTPS-capable anonymous/elite candidates, then health-checks them in parallel against `consumer-api.wolt.com` using a deliberately tiny `lat=0&lon=0` response. Only passing IPs enter the request pool. The default target is 20 healthy proxies, minimum usable pool is 8, health TTL is 10 minutes, source refresh is 15 minutes, health-check concurrency is 20, health timeout is 4 seconds, and failed request proxies cool down for 10 minutes. Useful variables are `WOLT_PROXYSCRAPE_TARGET_HEALTHY`, `WOLT_PROXYSCRAPE_MIN_HEALTHY`, `WOLT_PROXYSCRAPE_HEALTH_CONCURRENCY`, `WOLT_PROXYSCRAPE_HEALTH_TIMEOUT_MS`, `WOLT_PROXYSCRAPE_HEALTH_TTL_MS`, `WOLT_PROXYSCRAPE_HEALTH_MAX_CANDIDATES`, `WOLT_PROXYSCRAPE_REFRESH_MS`, `WOLT_PROXYSCRAPE_LIMIT`, `WOLT_PROXYSCRAPE_COUNTRY`, `WOLT_PROXYSCRAPE_MAX_TRIES`, and `WOLT_PROXYSCRAPE_PROXY_TIMEOUT_MS`. Set `WOLT_PROXYSCRAPE_HEALTH_CACHE_FILE` to a writable cache path to preserve the last healthy pool across restarts; the process uses it for fast warm start and schedules a fresh verification. Keep proxy credentials in a private environment file, never in Git.
 
 ## Scheduling and manual verification
 
 The only production scheduler is the `schedule` trigger in `check-discounts.yml`. GitHub cron expressions use UTC and might run late; all five runs use GitHub-hosted infrastructure.
 
-You can manually run `Update Wolt discount monitor` under GitHub Actions, choosing a limited set of city IDs. Manual runs also use `ubuntu-latest` and publish changed snapshots. Avoid `all_cities=true` unless intentionally budgeting the large Wolt and ScraperAPI request volume.
+You can manually run `Update Wolt discount monitor` under GitHub Actions, choosing a limited set of city IDs. Manual runs also use `ubuntu-latest` and publish changed snapshots. Avoid `all_cities=true` unless intentionally budgeting the large Wolt request volume.
 
 The old VPS scheduler should be disabled independently on its host if it still exists. Do not remove shared Node/API services without checking other consumers.
 
@@ -91,7 +92,7 @@ The old VPS scheduler should be disabled independently on its host if it still e
 1. `Test` workflow passes on the default branch.
 2. `Update Wolt discount monitor` scheduled run executes job `cloud` on `ubuntu-latest`; no self-hosted job exists.
 3. When data changes, the `publish` reusable workflow completes and reports the latest GitHub Pages URL.
-4. View the deployed `/config.js`: it must contain `window.WOLT_API_BASE_URL = "";` and must not point at the old VPS.
+4. View the deployed `/config.js`: it must contain `window.WOLT_API_BASE_URL = "";` and must remain static-first.
 5. Verify the site's `/data/latest.json` timestamp advances after a committed Vilnius scan. Telegram alerts continue to come from the GitHub workflow.
 6. Cached browser `WOLT_API_BASE_URL` is cleared when Pages provides an empty API configuration; old visitors should not call the former VPS origin.
 

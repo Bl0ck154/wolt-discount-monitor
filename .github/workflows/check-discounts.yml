@@ -22,11 +22,6 @@ on:
         required: false
         default: false
         type: boolean
-      scraperapi_smoke_test:
-        description: "Force one tiny Wolt request through ScraperAPI to validate the configured secret"
-        required: false
-        default: false
-        type: boolean
 
   # Five UTC checks for Vilnius and Frankfurt; the first adds Berlin, Warsaw and Prague.
   schedule:
@@ -64,32 +59,6 @@ jobs:
       - name: Verify Node runtime
         run: node -e "const major = Number(process.versions.node.split('.')[0]); if (major < 20) process.exit(1)"
 
-      - name: ScraperAPI smoke test
-        if: inputs.scraperapi_smoke_test
-        env:
-          SCRAPERAPI_API_KEY: ${{ secrets.SCRAPERAPI_API_KEY }}
-          WOLT_PROXYSCRAPE_ENABLED: "0"
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ -z "${SCRAPERAPI_API_KEY:-}" ]]; then
-            echo "::error::SCRAPERAPI_API_KEY repository secret is missing or empty."
-            exit 1
-          fi
-          node --input-type=module <<'NODE'
-          import { fetchJson } from "./src/wolt-api.mjs";
-          const target = "https://consumer-api.wolt.com/v1/pages/restaurants?lat=0&lon=0";
-          const result = await fetchJson(target, {
-            maxAttempts: 1,
-            forceProxy: true,
-            proxyDispatcher: null,
-            proxyScrapeEnabled: false,
-            timeoutMs: 30000,
-          });
-          if (!Array.isArray(result?.sections)) throw new Error("ScraperAPI returned an unexpected Wolt payload");
-          console.log(`ScraperAPI smoke test OK: Wolt sections=${result.sections.length}`);
-          NODE
-
       - name: Run tests
         # Pull-request CI already tests code: skip the full suite for data-only city refreshes.
         if: ${{ !inputs.parallel_scan }}
@@ -101,7 +70,6 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WOLT_NOTIFICATION_SECRET: ${{ secrets.WOLT_NOTIFICATION_SECRET }}
           WOLT_API_BASE_URL: ${{ vars.WOLT_API_BASE_URL }}
-          SCRAPERAPI_API_KEY: ${{ secrets.SCRAPERAPI_API_KEY }}
           TELEGRAM_ALLOW_SKIP: ${{ vars.TELEGRAM_ALLOW_SKIP }}
           MIN_VALUE_SCORE: ${{ vars.MIN_VALUE_SCORE }}
           MIN_GROCERY_PERCENT: ${{ vars.MIN_GROCERY_PERCENT }}
@@ -110,10 +78,6 @@ jobs:
           MIN_CASH_VALUE_RATIO: ${{ vars.MIN_CASH_VALUE_RATIO }}
           MIN_UNCONDITIONAL_CASH_REFERENCE: ${{ vars.MIN_UNCONDITIONAL_CASH_REFERENCE }}
           WOLT_CACHE_TTL_HOURS: ${{ vars.WOLT_CACHE_TTL_HOURS }}
-          WOLT_API_TIMEOUT_MS: ${{ vars.WOLT_API_TIMEOUT_MS }}
-          WOLT_API_MAX_ATTEMPTS: ${{ vars.WOLT_API_MAX_ATTEMPTS }}
-          WOLT_API_RETRY_BASE_MS: ${{ vars.WOLT_API_RETRY_BASE_MS }}
-          WOLT_API_RETRY_JITTER_MS: ${{ vars.WOLT_API_RETRY_JITTER_MS }}
           FORCE_WRITE: ${{ inputs.force_refresh && 'true' || 'false' }}
           WOLT_SCAN_CONCURRENCY: ${{ inputs.parallel_scan && '3' || '1' }}
           WOLT_REFRESH_CITY_CATALOG: "false"

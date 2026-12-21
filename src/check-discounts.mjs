@@ -3,9 +3,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import { CACHE_TTL_MS, CITY, PATHS, cityDataPaths, cityKey, cityLabel, isDefaultCity, notificationsEnabledFor } from "./config.mjs";
 import { diffSnapshots, interestingOfferIndex, isInterestingOffer, offerIndex, offerStableKey } from "./diff.mjs";
-import { fetchCityData, isSnapshotFresh } from "./wolt-api.mjs";
-import { fetchWoltCityCatalog } from "./wolt-cities.mjs";
-import { normalizeSnapshot } from "./normalize.mjs";
+import { isSnapshotFresh } from "./wolt-api.mjs";
+import { createMonitorSource } from "./monitor-source.mjs";
 import { formatTelegramMessage, sendTelegramMessage } from "./telegram.mjs";
 import { offerScore, sortOffersByValue } from "./offer-value.mjs";
 import { buildSeoSite } from "./build-seo-site.mjs";
@@ -22,8 +21,9 @@ import {
 } from "./public-snapshot.mjs";
 
 async function main() {
+  const monitor = createMonitorSource();
   const settings = await notificationPreferences();
-  const catalog = await loadOrFetchCityCatalog();
+  const catalog = await loadOrFetchCityCatalog(monitor);
   const cities = catalog.cities ?? [];
   const selectedCityIds = cityIdsToCheck(cities);
   const selectedCities = selectedCityIds.map((cityId) => {
@@ -38,7 +38,7 @@ async function main() {
   const concurrency = Number.isInteger(requestedParallelism)
     ? Math.max(1, Math.min(3, requestedParallelism)) : 1;
   const { results, failures } = await runCityScans(
-    selectedCities, (city) => checkCity(city, settings), { concurrency },
+    selectedCities, (city) => checkCity(city, settings, monitor), { concurrency },
   );
   for (const failure of failures) {
     console.error("City scan failed (" + failure.cityId.id + "): " + failure.error.message);
@@ -60,7 +60,7 @@ async function main() {
   }, null, 2));
 }
 
-async function checkCity(city, preferences) {
+async function checkCity(city, settings, monitor) {
   const paths = cityDataPaths(city);
   const notificationsEnabled = settings.available && enabledFor(city.id, notificationsEnabledFor(city), settings.preferences);
   const previousRaw = (await readJsonIfExists(paths.latest)) ?? (isDefaultCity(city) ? await readJsonIfExists(PATHS.latest) : null);
@@ -93,7 +93,10 @@ async function checkCity(city, preferences) {
 
   let current;
   try {
-    current = compactSnapshot(normalizeSnapshot(await fetchCityData(city)));
+    current = compactSnapshot(await monitor.snapshot(city, { force: process.env.FORCE_WRITE === "true" }));
+    if (previous?.schemaVersion === 2 && Date.parse(current.generatedAt) <= Date.parse(previous.generatedAt)) {
+      return cityResult(city, previous, { cacheHit: true, appeared: 0, disappeared: 0, interestingAppeared: 0, interestingEnded: 0, wroteFiles: false, telegram: { skipped: true, reason: "VPS snapshot has already been published" } });
+    }
   } catch (error) {
     if (!previous) throw error;
 
@@ -218,7 +221,7 @@ function cityIdsToCheck(cities) {
 // scan, and retain the last known good catalog during transient Wolt errors.
 const CITY_CATALOG_REFRESH_MS = 24 * 60 * 60 * 1000;
 
-async function loadOrFetchCityCatalog() {
+async function loadOrFetchCityCatalog(monitor) {
   const existing = await readJsonIfExists(PATHS.cityCatalog);
   const lastAttempt = Date.parse(existing?.lastRefreshAttemptAt ?? existing?.generatedAt ?? "");
   const cachedFresh = existing?.cities?.length &&
@@ -229,7 +232,7 @@ async function loadOrFetchCityCatalog() {
   }
 
   try {
-    return await fetchWoltCityCatalog();
+    return await monitor.catalog();
   } catch (error) {
     if (!existing?.cities?.length) throw error;
     console.warn("City catalog refresh failed; keeping last known good catalog for another 24h:", error.message);

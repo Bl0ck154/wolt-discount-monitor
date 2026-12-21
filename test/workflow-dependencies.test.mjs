@@ -18,8 +18,9 @@ test("production updater keeps the normal monitor path dependency-free", async (
   assert.ok(workflow.includes("uses: ./.github/workflows/deploy-pages.yml"), "updated data must trigger Pages");
   assert.ok(workflow.includes("if: needs.cloud.outputs.changed == 'true'"), "Pages should run only when data changed");
   assert.doesNotMatch(workflow, /run: npm ci/, "production monitor must not depend on npm registry availability");
-  const scraperSecretUses = (workflow.match(/SCRAPERAPI_API_KEY: \$\{\{ secrets\.SCRAPERAPI_API_KEY \}\}/g) ?? []).length;
-  assert.equal(scraperSecretUses, 2, "ScraperAPI secret should reach only optional smoke and the updater");
+  assert.doesNotMatch(workflow, /SCRAPERAPI/i);
+  assert.ok(workflow.includes("WOLT_API_BASE_URL:"));
+  assert.ok(workflow.includes("WOLT_NOTIFICATION_SECRET:"));
   assert.doesNotMatch(workflow, /Wolt connectivity preflight/, "avoid a spare Wolt request on every scan");
   assert.match(workflow, /WOLT_REFRESH_CITY_CATALOG: "false"/, "reuse Wolt city catalog during normal scans");
 });
@@ -32,6 +33,10 @@ test("city catalog uses a daily cache and survives transient upstream failures",
   assert.match(source, /lastRefreshAttemptAt: new Date\(\)\.toISOString\(\)/);
   const fetcher = await readFile(new URL("../src/wolt-cities.mjs", import.meta.url), "utf8");
   assert.match(fetcher, /maxAttempts: 2, retryBaseMs: 60_000/);
+  assert.match(source, /monitor\.catalog\(\)/);
+  assert.match(source, /monitor\.snapshot\(city/);
+  assert.match(source, /async function checkCity\(city, settings, monitor\)/);
+  assert.doesNotMatch(source, /await fetchCityData\(|await fetchWoltCityCatalog\(/);
 });
 
 test("direct Wolt fetch loads and runs without installed npm packages", async () => {

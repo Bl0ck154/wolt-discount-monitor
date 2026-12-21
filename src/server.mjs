@@ -1,7 +1,8 @@
+import { monitorAuthorized, freshMonitorSnapshot } from "./monitor-source.mjs";
 import { createNotificationHandler } from "./notification-controls.mjs";
 import { createHash } from "node:crypto";
 import { createServer } from "node:http";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { CITY, PATHS, cityKey } from "./config.mjs";
 import { normalizeSnapshot } from "./normalize.mjs";
@@ -33,6 +34,9 @@ const ALLOWED_ORIGINS = parseAllowedOrigins(process.env.WOLT_API_ALLOWED_ORIGINS
 const inFlight = new Map();
 const rateBuckets = new Map();
 let catalogPromise = null;
+let cachedCatalog = null;
+let catalogCheckedAt = 0;
+const CATALOG_TTL_MS = 24 * 60 * 60 * 1000;
 const refreshPool = new TaskPool({
   concurrency: REFRESH_CONCURRENCY,
   maxQueue: REFRESH_QUEUE_LIMIT,
@@ -66,6 +70,27 @@ async function handleRequest(request, response) {
   const url = new URL(request.url, `http://${request.headers.host ?? "localhost"}`);
   const pathname = decodeURIComponent(url.pathname);
   if (await notificationHandler(request, response, pathname)) return;
+
+  if (pathname.startsWith("/api/monitor/")) {
+    if (request.method !== "POST" || !monitorAuthorized(request.headers.authorization, process.env.WOLT_NOTIFICATION_SECRET)) throw httpError(403, "Forbidden");
+    if (pathname === "/api/monitor/catalog") {
+      sendJson(request, response, 200, await loadCatalog());
+      return;
+    }
+    const match = pathname.match(/^\/api\/monitor\/cities\/([^/]+)\/([^/]+)\/snapshot$/);
+    if (match) {
+      const city = await findCity(match[1] + "/" + match[2]);
+      const cachePath = snapshotPath(city);
+      const { snapshot, cacheStatus } = await freshMonitorSnapshot({
+        city, cached: await readJsonIfExists(cachePath), force: url.searchParams.get("force") === "1",
+        ttlMs: API_CACHE_TTL_MS, refresh: () => ensureRefresh(city, cachePath).promise,
+      });
+      response.setHeader("X-Wolt-Cache", cacheStatus);
+      sendJson(request, response, 200, snapshot);
+      return;
+    }
+    throw httpError(404, "Not found");
+  }
 
   if (request.method === "GET" && pathname === "/health") {
     sendJson(request, response, 200, {
@@ -148,10 +173,7 @@ async function latestSnapshot(city) {
 
   if (cached) {
     const compacted = compactSnapshot(cached);
-    if (JSON.stringify(compacted).length < JSON.stringify(cached).length) {
-      await writeJson(cachePath, compacted);
-    }
-    if (process.env.FORCE_WRITE !== "true" && isSnapshotFresh(compacted, { ttlMs: API_CACHE_TTL_MS })) {
+    if (process.env.FORCE_WRITE !== "true" && compacted.schemaVersion === 2 && isSnapshotFresh(compacted, { ttlMs: API_CACHE_TTL_MS })) {
       return { snapshot: compacted, cacheStatus: "HIT" };
     }
 
@@ -190,7 +212,7 @@ async function refreshSnapshot(city, cachePath) {
 }
 
 async function normalizeSnapshotFromWolt(city) {
-  return compactSnapshot(normalizeSnapshot(await fetchCityData(city)));
+  return compactSnapshot(normalizeSnapshot(await fetchCityData(city, { strict: true })));
 }
 
 async function citiesResponse(catalog) {
@@ -230,16 +252,33 @@ async function findCity(id) {
 }
 
 async function loadCatalog() {
-  if (!catalogPromise) catalogPromise = loadCatalogOnce();
+  if (cachedCatalog && Date.now() - catalogCheckedAt < CATALOG_TTL_MS) return cachedCatalog;
+  if (!catalogPromise) catalogPromise = loadCatalogOnce().finally(() => { catalogPromise = null; });
   return catalogPromise;
 }
 
 async function loadCatalogOnce() {
-  if (process.env.WOLT_REFRESH_CITY_CATALOG !== "true") {
-    const existing = await readJsonIfExists(PATHS.cityCatalog);
-    if (existing?.cities?.length) return existing;
+  const path = join(CACHE_DIR, "city-catalog.json");
+  const existing = cachedCatalog ?? await readJsonIfExists(path) ?? await readJsonIfExists(PATHS.cityCatalog);
+  const lastChecked = Date.parse(existing?.lastRefreshAttemptAt ?? existing?.generatedAt ?? "");
+  if (process.env.WOLT_REFRESH_CITY_CATALOG !== "true" && existing?.cities?.length &&
+      Number.isFinite(lastChecked) && Date.now() - lastChecked < CATALOG_TTL_MS) {
+    cachedCatalog = existing;
+    catalogCheckedAt = lastChecked;
+    return cachedCatalog;
   }
-  return fetchWoltCityCatalog();
+  try {
+    const catalog = await fetchWoltCityCatalog();
+    if (!catalog.cities?.length) throw new Error("Wolt catalog is empty");
+    cachedCatalog = catalog;
+  } catch (error) {
+    if (!existing?.cities?.length) throw error;
+    console.warn("Wolt catalog refresh failed; retaining last known catalog");
+    cachedCatalog = { ...existing, lastRefreshAttemptAt: new Date().toISOString() };
+  }
+  await writeJson(path, cachedCatalog);
+  catalogCheckedAt = Date.now();
+  return cachedCatalog;
 }
 
 function snapshotPath(city) {
@@ -344,7 +383,9 @@ async function readJsonIfExists(path) {
 
 async function writeJson(path, value) {
   await mkdir(dirname(path), { recursive: true });
-  await writeFile(path, jsonText(value), "utf8");
+  const tmp = path + ".tmp";
+  await writeFile(tmp, jsonText(value), "utf8");
+  await rename(tmp, path);
 }
 
 function httpError(statusCode, message) {

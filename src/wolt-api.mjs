@@ -7,8 +7,6 @@ import {
   warmProxyScrapePool,
 } from "./proxyscrape-pool.mjs";
 
-const SCRAPERAPI_API_URL = "https://api.scraperapi.com/";
-
 export { buildProxyScrapeListUrl, parseProxyScrapeList };
 
 let proxyAgent = null;
@@ -133,24 +131,6 @@ async function tryConfiguredFallbacks(url, { directError, fetchImpl, timeoutMs, 
     }
   }
 
-  const scraperApiKey = String(options.scraperApiKey ?? process.env.SCRAPERAPI_API_KEY ?? "").trim();
-  if (scraperApiKey) {
-    attemptedFallback = true;
-    console.warn("Trying ScraperAPI fallback after direct/proxy failure.");
-    try {
-      return await fetchViaScraperApi(url, {
-        apiKey: scraperApiKey,
-        fetchImpl: options.scraperApiFetchImpl ?? fetchImpl,
-        timeoutMs,
-        headers,
-        countryCode: options.scraperApiCountryCode ?? process.env.SCRAPERAPI_COUNTRY_CODE,
-      });
-    } catch (error) {
-      lastError = error;
-      console.warn(`ScraperAPI fallback failed: ${error.message}`);
-    }
-  }
-
   if (!attemptedFallback) throw directError;
   throw lastError;
 }
@@ -167,35 +147,6 @@ async function fetchJsonOnce(url, { fetchImpl, timeoutMs, headers, dispatcher } 
 
   const response = await fetchImpl(url, requestOptions);
   return parseJsonResponse(response, "Wolt API");
-}
-
-async function fetchViaScraperApi(url, { apiKey, fetchImpl, timeoutMs, headers, countryCode } = {}) {
-  const requestUrl = buildScraperApiUrl(url, apiKey, { countryCode });
-  const response = await fetchImpl(requestUrl, {
-    headers: {
-      ...WOLT_HEADERS,
-      ...headers,
-    },
-    signal: timeoutMs > 0 ? AbortSignal.timeout(timeoutMs) : undefined,
-  });
-  const text = await response.text();
-
-  if (response.ok) {
-    try {
-      return JSON.parse(text);
-    } catch (error) {
-      const invalidJson = new Error(`Invalid JSON from ScraperAPI/Wolt: ${error.message}; body: ${text.slice(0, 200)}`);
-      invalidJson.retryable = true;
-      throw invalidJson;
-    }
-  }
-
-  const error = new Error(`ScraperAPI ${response.status} ${response.statusText}: ${text.slice(0, 500)}`);
-  error.statusCode = response.status;
-  error.retryAfter = response.headers.get("retry-after");
-  // Avoid burning credits by repeatedly retrying auth/quota/client errors.
-  error.retryable = response.status >= 500;
-  throw error;
 }
 
 async function parseJsonResponse(response, sourceLabel) {
@@ -276,7 +227,6 @@ export function getWoltProxyStatus() {
     mode: normalizeProxyMode(process.env.WOLT_PROXY_MODE),
     configured: hasConfiguredWoltProxy(),
     proxyScrape: getProxyScrapeStatus(),
-    scraperApiConfigured: Boolean(String(process.env.SCRAPERAPI_API_KEY ?? "").trim()),
   };
 }
 
@@ -285,16 +235,6 @@ function isProxyScrapeEnabled(options = {}) {
     options.proxyScrapeEnabled ?? process.env.WOLT_PROXYSCRAPE_ENABLED,
     false,
   );
-}
-
-export function buildScraperApiUrl(targetUrl, apiKey, { countryCode } = {}) {
-  const url = new URL(SCRAPERAPI_API_URL);
-  url.searchParams.set("api_key", String(apiKey));
-  url.searchParams.set("url", String(targetUrl));
-  url.searchParams.set("keep_headers", "true");
-  const selectedCountry = String(countryCode ?? "").trim();
-  if (selectedCountry) url.searchParams.set("country_code", selectedCountry);
-  return url.toString();
 }
 
 function createProxyAgent(proxyUrl, ProxyAgent) {
@@ -312,13 +252,12 @@ function createProxyAgent(proxyUrl, ProxyAgent) {
 export function hasConfiguredWoltProxy() {
   return Boolean(
     String(process.env.WOLT_PROXY_URL ?? "").trim() ||
-    parseBoolean(process.env.WOLT_PROXYSCRAPE_ENABLED, false) ||
-    String(process.env.SCRAPERAPI_API_KEY ?? "").trim()
+    parseBoolean(process.env.WOLT_PROXYSCRAPE_ENABLED, false)
   );
 }
 
 function shouldTryProxyFallback(error) {
-  return error?.statusCode === 403 || error?.statusCode === 429 || isNetworkFetchError(error);
+  return error?.statusCode === 403 || isNetworkFetchError(error);
 }
 
 function shouldTryAnotherProxy(error) {
@@ -363,14 +302,16 @@ export function uniqueByVenue(rows) {
   return [...byKey.values()];
 }
 
-export async function fetchCityData(city = CITY) {
+export async function fetchCityData(city = CITY, { strict = false, fetchImpl, ...options } = {}) {
   const urls = endpoints(city);
   let promotionsPayload = { sections: [] };
   let restaurantsPayload = { sections: [] };
 
   try {
-    promotionsPayload = await fetchJson(urls.promotions, { maxAttempts: 1 });
+    promotionsPayload = await fetchJson(urls.promotions, { ...options, fetchImpl, maxAttempts: 1 });
+    if (strict && !Array.isArray(promotionsPayload?.sections)) throw new Error("Invalid promotions payload");
   } catch (error) {
+    if (strict) throw error;
     console.warn(`Could not fetch promotions endpoint; falling back to restaurant venues: ${error.message}`);
   }
 
@@ -379,11 +320,13 @@ export async function fetchCityData(city = CITY) {
 
   try {
     restaurantsPayload = await fetchJson(urls.restaurants, {
-      maxAttempts: promotionsPayload.sections?.length ? 2 : 3,
+      ...options, fetchImpl,
+      maxAttempts: strict ? 1 : promotionsPayload.sections?.length ? 2 : 3,
       retryBaseMs: 15000,
     });
+    if (strict && !Array.isArray(restaurantsPayload?.sections)) throw new Error("Invalid restaurants payload");
   } catch (error) {
-    if (!promotionsPayload.sections?.length) {
+    if (strict || !promotionsPayload.sections?.length) {
       throw error;
     }
     console.warn(`Could not fetch restaurants endpoint; continuing with promotion venues only: ${error.message}`);

@@ -218,7 +218,7 @@ Different cities refresh through a bounded worker pool rather than one global se
 
 Requests use timeouts and retry transient network failures, HTTP `429`, temporary invalid responses, and server-side `5xx` errors. Permanent client errors such as `404` are not retried.
 
-Wolt transport is configurable with `WOLT_PROXY_MODE=direct-first|proxy-first|proxy-only` (default `direct-first`). When ProxyScrape is enabled, raw free-proxy addresses are never used blindly: the monitor probes candidates in parallel against a tiny Wolt consumer-API response, keeps a scored pool of healthy IPs, rotates requests across that pool, cools failed IPs, replenishes the pool in the background, and can persist the last healthy set for fast process restarts. `proxy-first` makes that checked pool the primary transport while still allowing direct access if the pool temporarily fails. ScraperAPI remains the managed final fallback when `SCRAPERAPI_API_KEY` is set. Proxy credentials and API keys are server secrets and must never be committed.
+Wolt transport is configurable with `WOLT_PROXY_MODE=direct-first|proxy-first|proxy-only` (default `direct-first`). When ProxyScrape is enabled, raw free-proxy addresses are never used blindly: the monitor probes candidates in parallel against a tiny Wolt consumer-API response, keeps a scored pool of healthy IPs, rotates requests across that pool, cools failed IPs, replenishes the pool in the background, and can persist the last healthy set for fast process restarts. `proxy-first` makes that checked pool the primary transport while still allowing direct access if the pool temporarily fails. Proxy credentials and API keys are server secrets and must never be committed.
 
 ## Optional live API
 
@@ -264,7 +264,7 @@ The first daily scheduled scan also checks Berlin, Warsaw and Prague (best effor
 | [`compact-data.yml`](.github/workflows/compact-data.yml) | keeps generated history manageable |
 | [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) | deploys the public dashboard |
 
-The updater runs automatically five times daily on GitHub-hosted runners, independent of any VPS or self-hosted runner. If new data is committed, the same Actions run invokes the reusable Pages deployment. Manual `workflow_dispatch` runs use GitHub-hosted runners too. Scheduled checks refresh **Vilnius (`ltu/vilnius`) and Frankfurt (`deu/frankfurt`)** five times daily, while Telegram notifications are enabled for Vilnius and Frankfurt. Wolt requests use `SCRAPERAPI_API_KEY` as a fallback when direct access is rate-limited. [See Frankfurt deals](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt). Browsers never receive this key.
+The publisher runs automatically five times daily on GitHub-hosted runners and retrieves current snapshots from the authenticated live API. The live API owns Wolt collection, caching and bounded city refreshes. If new data is committed, the same Actions run invokes the reusable Pages deployment. Manual `workflow_dispatch` runs use GitHub-hosted runners too. Scheduled checks refresh **Vilnius (`ltu/vilnius`) and Frankfurt (`deu/frankfurt`)** five times daily, while Telegram notifications are enabled for Vilnius and Frankfurt. The publisher never requests Wolt directly; Telegram preferences are managed separately from collection. [See Frankfurt deals](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt).
 
 ## Privacy and security
 
