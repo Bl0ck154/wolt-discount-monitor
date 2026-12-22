@@ -47,20 +47,20 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**288 cities with stored snapshots**, including **22 updated within 24 hours** as of 2026-12-22 05:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**288 cities with stored snapshots**, including **22 updated within 24 hours** as of 2026-12-22 07:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-22 07:19 | 316 |
+| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-22 07:19 | 264 |
+| [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-22 07:19 | 504 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 07:19 | 213 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-22 07:19 | 218 |
 | [Šahy](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsahy) | 2026-12-22 05:22 | 3 |
 | [Čačak](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fcacak) | 2026-12-22 05:20 | 8 |
 | [Karlovy Vary](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fkarlovy-vary) | 2026-12-22 05:20 | 16 |
 | [Gorzów Wielkopolski](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fgorzow-wielkopolski) | 2026-12-22 05:19 | 2 |
 | [Rajec](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Frajec) | 2026-12-22 05:19 | 2 |
-| [Prostějov](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprostejov) | 2026-12-22 05:18 | 15 |
-| [Pieksämäki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fpieksamaki) | 2026-12-22 05:18 | 1 |
-| [Modi'in](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fmodiin) | 2026-12-22 05:18 | 12 |
-| [Haifa & HaKrayot](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fhaifa) | 2026-12-22 05:16 | 49 |
-| [Edessa](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fedessa) | 2026-12-22 05:16 | 2 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
