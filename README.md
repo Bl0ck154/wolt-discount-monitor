@@ -47,13 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**302 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-22 11:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**302 cities with stored snapshots**, including **34 updated within 24 hours** as of 2026-12-22 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 14:29 | 218 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-22 14:29 | 231 |
 | [Kutaisi](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Fkutaisi) | 2026-12-22 11:24 | 12 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 11:22 | 218 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-22 11:22 | 230 |
 | [Uherske Hradiste](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fuherske-hradiste) | 2026-12-22 08:52 | 4 |
 | [Rzeszów](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Frzeszow) | 2026-12-22 08:52 | 9 |
 | [Lefkada](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Flefkada) | 2026-12-22 08:52 | 4 |
