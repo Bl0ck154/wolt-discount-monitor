@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**295 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-22 07:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**295 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-22 08:49 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 08:49 | 214 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-22 08:49 | 218 |
 | [Nyíregyháza](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnyiregyhaza) | 2026-12-22 07:23 | 4 |
 | [Prizren](https://bl0ck154.github.io/wolt-discount-monitor/?city=xkx%2Fprizren) | 2026-12-22 07:23 | 3 |
 | [Borås](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fboras) | 2026-12-22 07:22 | 9 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Fier](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Ffier) | 2026-12-22 07:20 | 1 |
 | [Løvstad](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Floevstad) | 2026-12-22 07:20 | 0 |
 | [Vysoké Tatry + Svit](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fvysoke-tatry-svit) | 2026-12-22 07:20 | 5 |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-22 07:19 | 316 |
-| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-22 07:19 | 264 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
