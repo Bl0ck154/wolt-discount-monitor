@@ -47,18 +47,18 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**301 cities with stored snapshots**, including **36 updated within 24 hours** as of 2026-12-22 08:52 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**301 cities with stored snapshots**, including **33 updated within 24 hours** as of 2026-12-22 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 11:22 | 218 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-22 11:22 | 230 |
 | [Uherske Hradiste](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fuherske-hradiste) | 2026-12-22 08:52 | 4 |
 | [Rzeszów](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Frzeszow) | 2026-12-22 08:52 | 9 |
 | [Lefkada](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Flefkada) | 2026-12-22 08:52 | 4 |
 | [Ulvila](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fulvila) | 2026-12-22 08:50 | 16 |
 | [Kastav / Matulji](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fkastav-matulji) | 2026-12-22 08:50 | 0 |
 | [Gyöngyös](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fgyongyos) | 2026-12-22 08:50 | 0 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 08:49 | 214 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-22 08:49 | 218 |
 | [Nyíregyháza](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fnyiregyhaza) | 2026-12-22 07:23 | 4 |
 | [Prizren](https://bl0ck154.github.io/wolt-discount-monitor/?city=xkx%2Fprizren) | 2026-12-22 07:23 | 3 |
 
