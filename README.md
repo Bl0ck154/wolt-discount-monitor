@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**327 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-23 17:14 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**327 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-23 17:16 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Čakovec](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fcakovec) | 2026-12-23 17:14 | 5 |
-| [Szekszárd](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fszekszard) | 2026-12-23 17:14 | 6 |
+| [Čakovec](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fcakovec) | 2026-12-23 17:16 | 5 |
+| [Szekszárd](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fszekszard) | 2026-12-23 17:16 | 6 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-23 16:11 | 184 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-23 16:11 | 236 |
 | [Jihlava](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjihlava) | 2026-12-23 07:21 | 15 |
