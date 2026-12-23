@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**325 cities with stored snapshots**, including **35 updated within 24 hours** as of 2026-12-23 08:49 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**325 cities with stored snapshots**, including **29 updated within 24 hours** as of 2026-12-23 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-23 08:49 | 211 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-23 08:49 | 217 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-23 11:22 | 185 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-23 11:22 | 230 |
 | [Jihlava](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fjihlava) | 2026-12-23 07:21 | 15 |
 | [Frederikssund](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Ffrederikssund) | 2026-12-23 07:21 | 2 |
 | [Kerkyra](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkerkyra) | 2026-12-23 07:21 | 25 |
