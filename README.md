@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**311 cities with stored snapshots**, including **43 updated within 24 hours** as of 2026-12-23 02:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**314 cities with stored snapshots**, including **46 updated within 24 hours** as of 2026-12-23 02:30 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Varde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fvarde) | 2026-12-23 02:30 | 3 |
+| [Loimaa](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Floimaa) | 2026-12-23 02:30 | 4 |
+| [Lübeck](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Flubeck) | 2026-12-23 02:30 | 36 |
 | [Lahti](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flahti) | 2026-12-23 02:29 | 30 |
 | [Turany](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fturany) | 2026-12-23 02:29 | 6 |
 | [Ružomberok](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fruzomberok) | 2026-12-23 02:29 | 6 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Deva](https://bl0ck154.github.io/wolt-discount-monitor/?city=rou%2Fdeva) | 2026-12-23 02:27 | 3 |
 | [Chemnitz](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fchemnitz) | 2026-12-23 02:27 | 47 |
 | [Hanau](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fhanau) | 2026-12-23 02:26 | 12 |
-| [Gdynia](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fgdynia) | 2026-12-23 02:26 | 18 |
-| [Helsingør](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fhelsingoer) | 2026-12-23 02:26 | 3 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-22 16:11 | 217 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
