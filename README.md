@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**320 cities with stored snapshots**, including **52 updated within 24 hours** as of 2026-12-23 02:33 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**322 cities with stored snapshots**, including **54 updated within 24 hours** as of 2026-12-23 02:35 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Kuusamo](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkuusamo) | 2026-12-23 02:35 | 1 |
+| [Gråsten](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fgrasten) | 2026-12-23 02:35 | 0 |
 | [Pančevo](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fpancevo) | 2026-12-23 02:33 | 7 |
 | [Daugavpils](https://bl0ck154.github.io/wolt-discount-monitor/?city=lva%2Fdaugavpils) | 2026-12-23 02:33 | 3 |
 | [Mosjøen](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fmosjoeen) | 2026-12-23 02:33 | 0 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Äänekoski](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Faanekoski) | 2026-12-23 02:32 | 2 |
 | [Varde](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fvarde) | 2026-12-23 02:30 | 3 |
 | [Loimaa](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Floimaa) | 2026-12-23 02:30 | 4 |
-| [Lübeck](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Flubeck) | 2026-12-23 02:30 | 36 |
-| [Lahti](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flahti) | 2026-12-23 02:29 | 30 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
