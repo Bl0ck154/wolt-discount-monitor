@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/grc/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/hun/</loc>
@@ -85,7 +85,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/swe/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/berlin/</loc>
@@ -130,10 +130,6 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/lt/cities/ltu/vilnius/</loc>
     <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/goteborg/</loc>
-    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/chemnitz/</loc>
@@ -196,10 +192,6 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/boras/</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/pol/rzeszow/</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -210,6 +202,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/bgr/stara-zagora/</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/grc/thiva/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/kisvarda/</loc>
@@ -268,6 +264,10 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/hudiksvall/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/xkx/prizren/</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -290,9 +290,5 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/kuusamo/</loc>
     <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/revuca/</loc>
-    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
