@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**335 cities with stored snapshots**, including **16 updated within 24 hours** as of 2026-12-24 07:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**336 cities with stored snapshots**, including **17 updated within 24 hours** as of 2026-12-24 07:25 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Bielefeld](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbielefeld) | 2026-12-24 07:25 | 39 |
 | [Randers](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Franders) | 2026-12-24 07:24 | 10 |
 | [Miskolc](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fmiskolc) | 2026-12-24 07:24 | 7 |
 | [Heraklion](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fheraklion) | 2026-12-24 07:24 | 64 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Malta](https://bl0ck154.github.io/wolt-discount-monitor/?city=mlt%2Fmalta) | 2026-12-24 07:21 | 306 |
 | [Déli agglomeráció](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fdeli-agglomeracio) | 2026-12-24 07:21 | 1 |
 | [Jesenice](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fjesenice) | 2026-12-24 07:21 | 0 |
-| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-24 07:19 | 257 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
