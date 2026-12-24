@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**340 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-24 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**340 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-24 16:11 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-24 14:29 | 180 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-24 14:29 | 233 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-24 16:11 | 180 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-24 16:11 | 236 |
 | [Luleå](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Flulea) | 2026-12-24 08:52 | 2 |
 | [Düsseldorf](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fdusseldorf) | 2026-12-24 08:51 | 149 |
 | [Velenje](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fvelenje) | 2026-12-24 08:51 | 0 |
