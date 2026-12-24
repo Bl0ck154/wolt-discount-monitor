@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**339 cities with stored snapshots**, including **20 updated within 24 hours** as of 2026-12-24 08:51 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**340 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-24 08:52 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Luleå](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Flulea) | 2026-12-24 08:52 | 2 |
 | [Düsseldorf](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fdusseldorf) | 2026-12-24 08:51 | 149 |
 | [Velenje](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fvelenje) | 2026-12-24 08:51 | 0 |
 | [Kalundborg](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fkalundborg1) | 2026-12-24 08:51 | 2 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Randers](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Franders) | 2026-12-24 07:24 | 10 |
 | [Miskolc](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fmiskolc) | 2026-12-24 07:24 | 7 |
 | [Heraklion](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fheraklion) | 2026-12-24 07:24 | 64 |
-| [Hudiksvall](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fhudiksvall) | 2026-12-24 07:22 | 3 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
