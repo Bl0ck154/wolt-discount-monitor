@@ -28,6 +28,10 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/fin/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/deu/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -38,6 +42,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/hun/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/lva/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/ltu/</loc>
@@ -128,18 +136,6 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/grc/kerkyra/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/cze/jihlava/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cs/cities/cze/jihlava/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/randers/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -157,6 +153,10 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/lux/mersch/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/nokia/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
@@ -180,8 +180,8 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/frederikssund/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/lva/ventspils/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/kalundborg1/</loc>
