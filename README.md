@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**354 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-25 07:26 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**354 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-25 08:49 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-25 08:49 | 178 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-25 08:49 | 225 |
 | [Celje](https://bl0ck154.github.io/wolt-discount-monitor/?city=svn%2Fcelje) | 2026-12-25 07:26 | 0 |
 | [Västerås](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fvasteras) | 2026-12-25 07:26 | 14 |
 | [Kragujevac](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fkragujevac) | 2026-12-25 07:25 | 12 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Valmiera](https://bl0ck154.github.io/wolt-discount-monitor/?city=lva%2Fvalmiera) | 2026-12-25 07:24 | 0 |
 | [Eilat](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Feilat) | 2026-12-25 07:24 | 11 |
 | [Linköping](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Flinkoping) | 2026-12-25 07:24 | 21 |
-| [Nokia](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fnokia) | 2026-12-25 07:22 | 6 |
-| [Ventspils](https://bl0ck154.github.io/wolt-discount-monitor/?city=lva%2Fventspils) | 2026-12-25 07:22 | 3 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
