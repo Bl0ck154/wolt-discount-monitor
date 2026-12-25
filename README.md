@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**349 cities with stored snapshots**, including **22 updated within 24 hours** as of 2026-12-25 07:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**352 cities with stored snapshots**, including **22 updated within 24 hours** as of 2026-12-25 07:25 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Kragujevac](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fkragujevac) | 2026-12-25 07:25 | 12 |
+| [Havířov](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fhavirov) | 2026-12-25 07:25 | 16 |
+| [Skiathos](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fskiathos) | 2026-12-25 07:25 | 2 |
 | [Valmiera](https://bl0ck154.github.io/wolt-discount-monitor/?city=lva%2Fvalmiera) | 2026-12-25 07:24 | 0 |
 | [Eilat](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Feilat) | 2026-12-25 07:24 | 11 |
 | [Linköping](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Flinkoping) | 2026-12-25 07:24 | 21 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Ventspils](https://bl0ck154.github.io/wolt-discount-monitor/?city=lva%2Fventspils) | 2026-12-25 07:22 | 3 |
 | [Szombathely](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fszombathely) | 2026-12-25 07:22 | 0 |
 | [Kysucké Nové Mesto](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fkysucke-nove-mesto) | 2026-12-25 07:21 | 6 |
-| [Mersch](https://bl0ck154.github.io/wolt-discount-monitor/?city=lux%2Fmersch) | 2026-12-25 07:21 | 6 |
-| [Havlickuv Brod](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fhavlickuv-brod) | 2026-12-25 07:21 | 4 |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-25 07:19 | 264 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
