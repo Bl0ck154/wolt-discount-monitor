@@ -28,8 +28,12 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/geo/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/deu/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/grc/</loc>
@@ -136,6 +140,14 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/kaiserslautern/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/de/cities/deu/kaiserslautern/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/bielefeld/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -220,6 +232,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/kalajoki/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/kalundborg1/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -234,5 +250,9 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/deli-agglomeracio/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/geo/kobuleti/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>
