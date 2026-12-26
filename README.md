@@ -47,20 +47,20 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**366 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-26 02:52 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**366 cities with stored snapshots**, including **32 updated within 24 hours** as of 2026-12-26 07:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-26 07:19 | 263 |
+| [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2026-12-26 07:19 | 255 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-26 07:19 | 177 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-26 07:19 | 223 |
+| [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2026-12-26 07:19 | 487 |
 | [Allerød](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Falleroed) | 2026-12-26 02:52 | 6 |
 | [Niš](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fnis) | 2026-12-26 02:52 | 31 |
 | [Grocka](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fgrocka) | 2026-12-26 02:52 | 2 |
 | [Stuttgart](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fstuttgart) | 2026-12-26 02:50 | 114 |
 | [Trenčín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Ftrencin) | 2026-12-26 02:50 | 8 |
-| [Skövde](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fskovde) | 2026-12-26 02:50 | 9 |
-| [Kalajoki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkalajoki) | 2026-12-26 02:48 | 2 |
-| [Kobuleti](https://bl0ck154.github.io/wolt-discount-monitor/?city=geo%2Fkobuleti) | 2026-12-26 02:48 | 1 |
-| [Kaiserslautern](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fkaiserslautern) | 2026-12-26 02:48 | 43 |
-| [Kristiansand](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fkristiansand) | 2026-12-26 02:46 | 8 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
