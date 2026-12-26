@@ -47,15 +47,15 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**373 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-26 08:51 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**373 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-26 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-26 11:22 | 177 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-26 11:22 | 223 |
 | [Florina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fflorina) | 2026-12-26 08:51 | 5 |
 | [Kefalonia](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkefalonia) | 2026-12-26 08:51 | 3 |
 | [Hasharon area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fhasharon) | 2026-12-26 08:50 | 62 |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-26 08:49 | 178 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-26 08:49 | 223 |
 | [Netivot - Sderot area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fnetivot-sderot-area) | 2026-12-26 07:22 | 12 |
 | [Nakhchivan](https://bl0ck154.github.io/wolt-discount-monitor/?city=aze%2Fnakhchivan) | 2026-12-26 07:21 | 28 |
 | [Amaliada](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Famaliada) | 2026-12-26 07:21 | 3 |
