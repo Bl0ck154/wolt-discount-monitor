@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**376 cities with stored snapshots**, including **27 updated within 24 hours** as of 2026-12-26 17:33 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**378 cities with stored snapshots**, including **29 updated within 24 hours** as of 2026-12-26 17:34 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Osijek](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fosijek) | 2026-12-26 17:34 | 31 |
+| [Karkkila](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkarkkila) | 2026-12-26 17:34 | 2 |
 | [Atyrau](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fatyrau) | 2026-12-26 17:33 | 49 |
 | [Skarinou](https://bl0ck154.github.io/wolt-discount-monitor/?city=cyp%2Fskarinou) | 2026-12-26 17:32 | 0 |
 | [Shaki](https://bl0ck154.github.io/wolt-discount-monitor/?city=aze%2Fshaki) | 2026-12-26 17:32 | 8 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Florina](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fflorina) | 2026-12-26 08:51 | 5 |
 | [Kefalonia](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fkefalonia) | 2026-12-26 08:51 | 3 |
 | [Hasharon area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fhasharon) | 2026-12-26 08:50 | 62 |
-| [Netivot - Sderot area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Fnetivot-sderot-area) | 2026-12-26 07:22 | 12 |
-| [Nakhchivan](https://bl0ck154.github.io/wolt-discount-monitor/?city=aze%2Fnakhchivan) | 2026-12-26 07:21 | 28 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
