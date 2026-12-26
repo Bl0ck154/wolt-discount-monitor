@@ -5,5 +5,6 @@
 <description>Recently detected public Wolt deals. Check final terms and eligibility in Wolt.</description>
 <language>en</language>
 <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://bl0ck154.github.io/wolt-discount-monitor/feeds/nor-kristiansand.xml" rel="self" type="application/rss+xml"/>
-
+<item><title>Los Tacos Kristiansand: NOK 40 off</title><link>https://wolt.com/en/nor/kristiansand/restaurant/los-tacos-kristiansand</link><guid isPermaLink='false'>nor/kristiansand:los-tacos-kristiansand|nok 40 off:2026-12-26T02:46:50.334Z</guid><pubDate>Sat, 26 Dec 2026 02:46:50 GMT</pubDate><description>NOK 40 off. Check final price and terms in Wolt.</description></item>
+<item><title>Peppes Pizza - Sørlandssenteret: NOK 40 off</title><link>https://wolt.com/en/nor/kristiansand/restaurant/peppes-pizza-sorlandssenteret</link><guid isPermaLink='false'>nor/kristiansand:peppes-pizza-sorlandssenteret|nok 40 off:2026-12-26T02:46:50.334Z</guid><pubDate>Sat, 26 Dec 2026 02:46:50 GMT</pubDate><description>NOK 40 off. Check final price and terms in Wolt.</description></item>
 </channel></rss>
