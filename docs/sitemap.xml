@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/isr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/lva/</loc>
@@ -62,10 +62,6 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/lux/</loc>
     <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/mlt/</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/nor/</loc>
@@ -94,10 +90,6 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/de/cities/deu/berlin/</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/mlt/malta/</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/cze/prague/</loc>
@@ -196,6 +188,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/isr/netivot-sderot-area/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/isr/eilat/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -210,10 +206,6 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/nor/kristiansand/</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/grc/thiva/</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/trencin/</loc>
@@ -260,10 +252,6 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/hudiksvall/</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/szolnok/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -290,10 +278,6 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/grc/skiathos/</loc>
     <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/deli-agglomeracio/</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/geo/kobuleti/</loc>
