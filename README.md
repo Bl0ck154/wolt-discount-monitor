@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**395 cities with stored snapshots**, including **27 updated within 24 hours** as of 2026-12-27 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**395 cities with stored snapshots**, including **27 updated within 24 hours** as of 2026-12-27 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-27 11:22 | 182 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-27 11:22 | 222 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-27 14:29 | 184 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-27 14:29 | 227 |
 | [Astana](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fnur-sultan) | 2026-12-27 07:28 | 322 |
 | [Šamorín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsamorin) | 2026-12-27 07:28 | 3 |
 | [Mór](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fhun-mor) | 2026-12-27 07:28 | 2 |
