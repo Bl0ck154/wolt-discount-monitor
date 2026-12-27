@@ -47,20 +47,20 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**395 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-27 07:28 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**395 cities with stored snapshots**, including **30 updated within 24 hours** as of 2026-12-27 08:49 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-27 08:49 | 181 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-27 08:49 | 221 |
 | [Astana](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fnur-sultan) | 2026-12-27 07:28 | 322 |
 | [Šamorín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsamorin) | 2026-12-27 07:28 | 3 |
 | [Mór](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fhun-mor) | 2026-12-27 07:28 | 2 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-27 07:27 | 221 |
 | [Dolný Kubín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdolny-kubin) | 2026-12-27 07:27 | 6 |
 | [Kankaanpää](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkankaanpaa) | 2026-12-27 07:27 | 1 |
 | [Gelsenkirchen](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fgelsenkirchen) | 2026-12-27 07:25 | 106 |
 | [Makarska](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmakarska) | 2026-12-27 07:25 | 0 |
 | [Liberec](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fliberec) | 2026-12-27 07:25 | 15 |
-| [Thessaloniki](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fthessaloniki) | 2026-12-27 07:24 | 270 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
