@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**387 cities with stored snapshots**, including **22 updated within 24 hours** as of 2026-12-27 07:24 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**390 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-27 07:25 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Gelsenkirchen](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fgelsenkirchen) | 2026-12-27 07:25 | 106 |
+| [Makarska](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmakarska) | 2026-12-27 07:25 | 0 |
+| [Liberec](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fliberec) | 2026-12-27 07:25 | 15 |
 | [Thessaloniki](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Fthessaloniki) | 2026-12-27 07:24 | 270 |
 | [Sveti Ivan Zelina](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fsveti-ivan-zelina) | 2026-12-27 07:24 | 0 |
 | [Lankaran](https://bl0ck154.github.io/wolt-discount-monitor/?city=aze%2Flankaran) | 2026-12-27 07:24 | 3 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Eskilstuna](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Feskilstuna) | 2026-12-27 07:22 | 19 |
 | [Arandjelovac](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Farandjelovac) | 2026-12-27 07:22 | 0 |
 | [Silkeborg](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fsilkeborg) | 2026-12-27 07:21 | 0 |
-| [Tauragė](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Ftaurage) | 2026-12-27 07:21 | 6 |
-| [Mönchengladbach](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fmonchengladbach) | 2026-12-27 07:21 | 26 |
-| [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-27 07:19 | 268 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
