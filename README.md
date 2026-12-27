@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**390 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-27 07:25 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**392 cities with stored snapshots**, including **27 updated within 24 hours** as of 2026-12-27 07:27 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-27 07:27 | 221 |
+| [Dolný Kubín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdolny-kubin) | 2026-12-27 07:27 | 6 |
+| [Kankaanpää](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkankaanpaa) | 2026-12-27 07:27 | 1 |
 | [Gelsenkirchen](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fgelsenkirchen) | 2026-12-27 07:25 | 106 |
 | [Makarska](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fmakarska) | 2026-12-27 07:25 | 0 |
 | [Liberec](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fliberec) | 2026-12-27 07:25 | 15 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Sveti Ivan Zelina](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fsveti-ivan-zelina) | 2026-12-27 07:24 | 0 |
 | [Lankaran](https://bl0ck154.github.io/wolt-discount-monitor/?city=aze%2Flankaran) | 2026-12-27 07:24 | 3 |
 | [Fredrikstad](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Ffredrikstad) | 2026-12-27 07:22 | 11 |
-| [Eskilstuna](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Feskilstuna) | 2026-12-27 07:22 | 19 |
-| [Arandjelovac](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Farandjelovac) | 2026-12-27 07:22 | 0 |
-| [Silkeborg](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fsilkeborg) | 2026-12-27 07:21 | 0 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->

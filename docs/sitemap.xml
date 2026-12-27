@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/fin/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/geo/</loc>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/svk/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/swe/</loc>
@@ -192,10 +192,6 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/vasteras/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/isr/netivot-sderot-area/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -222,6 +218,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/alleroed/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/dolny-kubin/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/ltu/taurage/</loc>
@@ -270,6 +270,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/karkkila/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/kankaanpaa/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/geo/kobuleti/</loc>
