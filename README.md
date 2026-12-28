@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**395 cities with stored snapshots**, including **5 updated within 24 hours** as of 2026-12-28 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**396 cities with stored snapshots**, including **6 updated within 24 hours** as of 2026-12-28 11:23 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Hlohovec](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fhlohovec) | 2026-12-28 11:23 | 0 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-28 11:22 | 168 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-28 11:22 | 224 |
 | [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-28 07:19 | 269 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Šamorín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fsamorin) | 2026-12-27 07:28 | 3 |
 | [Mór](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fhun-mor) | 2026-12-27 07:28 | 2 |
 | [Dolný Kubín](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fdolny-kubin) | 2026-12-27 07:27 | 6 |
-| [Kankaanpää](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkankaanpaa) | 2026-12-27 07:27 | 1 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
