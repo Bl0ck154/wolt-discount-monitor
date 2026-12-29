@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/dnk/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/fin/</loc>
@@ -37,11 +37,11 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/grc/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/hun/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/kaz/</loc>
@@ -132,16 +132,12 @@
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/deu/monchengladbach/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/de/cities/deu/monchengladbach/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/eskilstuna/</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/dnk/ballerup-herlev/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/cze/liberec/</loc>
@@ -156,15 +152,11 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/grc/chios/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/svk/dolny-kubin/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/ltu/taurage/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://bl0ck154.github.io/wolt-discount-monitor/lt/cities/ltu/taurage/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -186,6 +178,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/hun-mor/</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/hun/szentendre/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/fin/kankaanpaa/</loc>
