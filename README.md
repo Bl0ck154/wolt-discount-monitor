@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**416 cities with stored snapshots**, including **25 updated within 24 hours** as of 2026-12-29 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**418 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-29 20:18 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Púchov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fpuchov) | 2026-12-29 20:18 | 5 |
+| [Taldykorgan](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Ftaldykorgan) | 2026-12-29 20:18 | 16 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-29 14:29 | 165 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-29 14:29 | 224 |
 | [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2026-12-29 14:10 | 273 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Novi Pazar](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fnovi-pazar) | 2026-12-29 07:26 | 0 |
 | [Sæby](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fsaeby) | 2026-12-29 07:26 | 2 |
 | [Sandnes](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fsandnes) | 2026-12-29 07:25 | 11 |
-| [Beroun-Kraluv Dvur](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fberoun-kraluv-dvur) | 2026-12-29 07:25 | 7 |
-| [Sternberk](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fsternberk) | 2026-12-29 07:25 | 4 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
