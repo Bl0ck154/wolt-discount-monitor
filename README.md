@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**414 cities with stored snapshots**, including **24 updated within 24 hours** as of 2026-12-29 07:26 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**414 cities with stored snapshots**, including **24 updated within 24 hours** as of 2026-12-29 08:49 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2026-12-29 08:49 | 162 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2026-12-29 08:49 | 218 |
 | [Novi Pazar](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fnovi-pazar) | 2026-12-29 07:26 | 0 |
 | [Sæby](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fsaeby) | 2026-12-29 07:26 | 2 |
 | [Sandnes](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fsandnes) | 2026-12-29 07:25 | 11 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Baku](https://bl0ck154.github.io/wolt-discount-monitor/?city=aze%2Fbaku) | 2026-12-29 07:23 | 360 |
 | [Espoo](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fespoo) | 2026-12-29 07:23 | 48 |
 | [Helsingborg](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Fhelsingborg) | 2026-12-29 07:23 | 15 |
-| [Turcianske Teplice](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fturcianske-teplice) | 2026-12-29 07:22 | 5 |
-| [Klagenfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fklagenfurt) | 2026-12-29 07:22 | 8 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
