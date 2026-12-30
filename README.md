@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**425 cities with stored snapshots**, including **14 updated within 24 hours** as of 2026-12-30 14:31 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**427 cities with stored snapshots**, including **16 updated within 24 hours** as of 2026-12-30 14:32 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Partizánske](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fpartizanske) | 2026-12-30 14:32 | 4 |
+| [Laitila](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Flaitila) | 2026-12-30 14:32 | 2 |
 | [Ekibastuz](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fekibastuz) | 2026-12-30 14:31 | 11 |
 | [Freiburg im Breisgau](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffreiburg-im-breisgau) | 2026-12-30 14:31 | 38 |
 | [Siófok](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fsiofok) | 2026-12-30 14:31 | 2 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Bardejov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fbardejov) | 2026-12-30 08:50 | 4 |
 | [Sipoo](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fsipoo) | 2026-12-30 08:50 | 3 |
 | [Forssa](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fforssa) | 2026-12-30 07:22 | 0 |
-| [Púchov](https://bl0ck154.github.io/wolt-discount-monitor/?city=svk%2Fpuchov) | 2026-12-30 07:20 | 5 |
-| [Taldykorgan](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Ftaldykorgan) | 2026-12-30 07:20 | 18 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
