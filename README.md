@@ -47,7 +47,7 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**437 cities with stored snapshots**, including **23 updated within 24 hours** as of 2026-12-31 08:50 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**437 cities with stored snapshots**, including **21 updated within 24 hours** as of 2026-12-31 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
