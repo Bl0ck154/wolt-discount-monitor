@@ -47,18 +47,18 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**445 cities with stored snapshots**, including **24 updated within 24 hours** as of 2027-01-01 07:19 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**445 cities with stored snapshots**, including **24 updated within 24 hours** as of 2027-01-01 07:20 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Naujoji Akmenė](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fnaujoji-akmene) | 2027-01-01 07:20 | 1 |
+| [Pula](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fpula) | 2027-01-01 07:20 | 7 |
+| [Hollola](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fhollola) | 2027-01-01 07:20 | 22 |
 | [Prague](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fprague) | 2027-01-01 07:19 | 248 |
 | [Warsaw](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fwarsaw) | 2027-01-01 07:19 | 229 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2027-01-01 07:19 | 172 |
 | [Berlin](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fberlin) | 2027-01-01 07:19 | 447 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 07:19 | 197 |
-| [Naujoji Akmenė](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fnaujoji-akmene) | 2026-12-31 18:26 | 1 |
-| [Pula](https://bl0ck154.github.io/wolt-discount-monitor/?city=hrv%2Fpula) | 2026-12-31 18:26 | 13 |
-| [Hollola](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fhollola) | 2026-12-31 18:26 | 22 |
 | [Alta](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Falta) | 2026-12-31 16:12 | 1 |
 | [Kangasniemi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkangasniemi) | 2026-12-31 16:12 | 0 |
 
