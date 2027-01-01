@@ -47,10 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**458 cities with stored snapshots**, including **30 updated within 24 hours** as of 2027-01-01 07:26 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**458 cities with stored snapshots**, including **30 updated within 24 hours** as of 2027-01-01 08:49 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2027-01-01 08:49 | 174 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 08:49 | 196 |
 | [Kėdainiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fkedainiai) | 2027-01-01 07:26 | 1 |
 | [Riihimäki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Friihimaki) | 2027-01-01 07:26 | 2 |
 | [Brunswick](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbrunswick) | 2027-01-01 07:25 | 33 |
@@ -59,8 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [TLV - Herzliya area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Ftel-aviv) | 2027-01-01 07:24 | 106 |
 | [Landskrona](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Flandskrona) | 2027-01-01 07:24 | 3 |
 | [Taraz](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Ftaraz) | 2027-01-01 07:24 | 7 |
-| [Kopervik](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fkopervik) | 2027-01-01 07:23 | 0 |
-| [Eiker](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Feiker) | 2027-01-01 07:23 | 2 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
