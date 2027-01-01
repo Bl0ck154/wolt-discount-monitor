@@ -47,12 +47,12 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**458 cities with stored snapshots**, including **27 updated within 24 hours** as of 2027-01-01 11:22 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**458 cities with stored snapshots**, including **27 updated within 24 hours** as of 2027-01-01 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
-| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2027-01-01 11:22 | 177 |
-| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 11:22 | 196 |
+| [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2027-01-01 14:29 | 178 |
+| [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 14:29 | 201 |
 | [Kėdainiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fkedainiai) | 2027-01-01 07:26 | 1 |
 | [Riihimäki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Friihimaki) | 2027-01-01 07:26 | 2 |
 | [Brunswick](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbrunswick) | 2027-01-01 07:25 | 33 |
