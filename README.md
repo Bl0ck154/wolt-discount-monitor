@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**458 cities with stored snapshots**, including **27 updated within 24 hours** as of 2027-01-01 14:29 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**461 cities with stored snapshots**, including **30 updated within 24 hours** as of 2027-01-01 14:30 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Szczecin-Prawobrzeże](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fszczecin-prawobrzeze) | 2027-01-01 14:30 | 4 |
+| [Budapest Park](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fbudapest-park) | 2027-01-01 14:30 | 0 |
+| [Qonaev](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fqonaev) | 2027-01-01 14:30 | 1 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2027-01-01 14:29 | 178 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 14:29 | 201 |
 | [Kėdainiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fkedainiai) | 2027-01-01 07:26 | 1 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Brunswick](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbrunswick) | 2027-01-01 07:25 | 33 |
 | [Karvina](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fkarvina) | 2027-01-01 07:25 | 4 |
 | [Arta](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Farta) | 2027-01-01 07:25 | 7 |
-| [TLV - Herzliya area](https://bl0ck154.github.io/wolt-discount-monitor/?city=isr%2Ftel-aviv) | 2027-01-01 07:24 | 106 |
-| [Landskrona](https://bl0ck154.github.io/wolt-discount-monitor/?city=swe%2Flandskrona) | 2027-01-01 07:24 | 3 |
-| [Taraz](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Ftaraz) | 2027-01-01 07:24 | 7 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
