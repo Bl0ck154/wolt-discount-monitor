@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**461 cities with stored snapshots**, including **30 updated within 24 hours** as of 2027-01-01 14:30 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**464 cities with stored snapshots**, including **30 updated within 24 hours** as of 2027-01-01 14:31 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Mlada Boleslav](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fmlada-boleslav) | 2027-01-01 14:31 | 7 |
+| [Odder](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fodder) | 2027-01-01 14:31 | 0 |
+| [Horten](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fhorten) | 2027-01-01 14:31 | 0 |
 | [Szczecin-Prawobrzeże](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fszczecin-prawobrzeze) | 2027-01-01 14:30 | 4 |
 | [Budapest Park](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fbudapest-park) | 2027-01-01 14:30 | 0 |
 | [Qonaev](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fqonaev) | 2027-01-01 14:30 | 1 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 14:29 | 201 |
 | [Kėdainiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fkedainiai) | 2027-01-01 07:26 | 1 |
 | [Riihimäki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Friihimaki) | 2027-01-01 07:26 | 2 |
-| [Brunswick](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Fbrunswick) | 2027-01-01 07:25 | 33 |
-| [Karvina](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fkarvina) | 2027-01-01 07:25 | 4 |
-| [Arta](https://bl0ck154.github.io/wolt-discount-monitor/?city=grc%2Farta) | 2027-01-01 07:25 | 7 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
