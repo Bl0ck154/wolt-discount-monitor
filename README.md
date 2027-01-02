@@ -47,10 +47,11 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**475 cities with stored snapshots**, including **40 updated within 24 hours** as of 2027-01-02 02:59 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**476 cities with stored snapshots**, including **41 updated within 24 hours** as of 2027-01-02 03:01 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Hamina](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fhamina) | 2027-01-02 03:01 | 1 |
 | [Jezqazgan](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fjezqazgan) | 2027-01-02 02:59 | 1 |
 | [Cēsis](https://bl0ck154.github.io/wolt-discount-monitor/?city=lva%2Fcesis) | 2027-01-02 02:59 | 1 |
 | [Borča](https://bl0ck154.github.io/wolt-discount-monitor/?city=srb%2Fborca) | 2027-01-02 02:59 | 0 |
@@ -60,7 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Vienna](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fvienna) | 2027-01-02 02:57 | 109 |
 | [Joensuu](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fjoensuu) | 2027-01-02 02:57 | 11 |
 | [Kemi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkemi) | 2027-01-02 02:57 | 0 |
-| [Sarandë](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Fsarande) | 2027-01-02 02:56 | 3 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
