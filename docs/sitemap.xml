@@ -2,18 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/methodology/</loc>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/alb/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/hrv/</loc>
@@ -21,7 +25,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/cze/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/fin/</loc>
@@ -53,7 +57,7 @@
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/ltu/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/countries/nor/</loc>
@@ -208,6 +212,14 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/cze/strakonice/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cs/cities/cze/strakonice/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/pol/szczecin-prawobrzeze/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
@@ -230,6 +242,10 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/swe/landskrona/</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/alb/sarande/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/mkd/tetovo/</loc>
@@ -286,5 +302,13 @@
   <url>
     <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/kaz/qonaev/</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/cities/ltu/utena/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://bl0ck154.github.io/wolt-discount-monitor/lt/cities/ltu/utena/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>

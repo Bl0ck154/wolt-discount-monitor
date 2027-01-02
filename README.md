@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**464 cities with stored snapshots**, including **30 updated within 24 hours** as of 2027-01-01 16:11 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**466 cities with stored snapshots**, including **31 updated within 24 hours** as of 2027-01-02 02:54 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Strakonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fstrakonice) | 2027-01-02 02:54 | 4 |
+| [Sarandë](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Fsarande) | 2027-01-02 02:54 | 3 |
+| [Utena](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Futena) | 2027-01-02 02:54 | 1 |
 | [Vilnius](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fvilnius) | 2027-01-01 16:11 | 178 |
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 16:11 | 200 |
 | [Mlada Boleslav](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fmlada-boleslav) | 2027-01-01 14:31 | 7 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Horten](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fhorten) | 2027-01-01 14:31 | 0 |
 | [Szczecin-Prawobrzeże](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fszczecin-prawobrzeze) | 2027-01-01 14:30 | 4 |
 | [Budapest Park](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fbudapest-park) | 2027-01-01 14:30 | 0 |
-| [Qonaev](https://bl0ck154.github.io/wolt-discount-monitor/?city=kaz%2Fqonaev) | 2027-01-01 14:30 | 1 |
-| [Kėdainiai](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Fkedainiai) | 2027-01-01 07:26 | 1 |
-| [Riihimäki](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Friihimaki) | 2027-01-01 07:26 | 2 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
