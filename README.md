@@ -47,10 +47,13 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 <!-- AUTO_COVERAGE_START -->
 ### Latest snapshot coverage
 
-**466 cities with stored snapshots**, including **31 updated within 24 hours** as of 2027-01-02 02:56 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
+**469 cities with stored snapshots**, including **34 updated within 24 hours** as of 2027-01-02 02:57 UTC. The full catalog is much larger; catalog membership does not mean fresh deals are available.
 
 | City | Last scan (UTC) | Ranked deal venues |
 | --- | --- | ---: |
+| [Vienna](https://bl0ck154.github.io/wolt-discount-monitor/?city=aut%2Fvienna) | 2027-01-02 02:57 | 109 |
+| [Joensuu](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fjoensuu) | 2027-01-02 02:57 | 11 |
+| [Kemi](https://bl0ck154.github.io/wolt-discount-monitor/?city=fin%2Fkemi) | 2027-01-02 02:57 | 0 |
 | [Sarandë](https://bl0ck154.github.io/wolt-discount-monitor/?city=alb%2Fsarande) | 2027-01-02 02:56 | 3 |
 | [Strakonice](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fstrakonice) | 2027-01-02 02:56 | 4 |
 | [Utena](https://bl0ck154.github.io/wolt-discount-monitor/?city=ltu%2Futena) | 2027-01-02 02:56 | 1 |
@@ -58,9 +61,6 @@ Wolt can have a lot of promotions at the same time, but finding the useful ones 
 | [Frankfurt](https://bl0ck154.github.io/wolt-discount-monitor/?city=deu%2Ffrankfurt) | 2027-01-01 16:11 | 200 |
 | [Mlada Boleslav](https://bl0ck154.github.io/wolt-discount-monitor/?city=cze%2Fmlada-boleslav) | 2027-01-01 14:31 | 7 |
 | [Odder](https://bl0ck154.github.io/wolt-discount-monitor/?city=dnk%2Fodder) | 2027-01-01 14:31 | 0 |
-| [Horten](https://bl0ck154.github.io/wolt-discount-monitor/?city=nor%2Fhorten) | 2027-01-01 14:31 | 0 |
-| [Szczecin-Prawobrzeże](https://bl0ck154.github.io/wolt-discount-monitor/?city=pol%2Fszczecin-prawobrzeze) | 2027-01-01 14:30 | 4 |
-| [Budapest Park](https://bl0ck154.github.io/wolt-discount-monitor/?city=hun%2Fbudapest-park) | 2027-01-01 14:30 | 0 |
 
 Offers are observed, not personalized. Check eligibility and the final delivery/service fees in Wolt.
 <!-- AUTO_COVERAGE_END -->
